@@ -1,0 +1,684 @@
+%PDF-1.4
+%âãÏÓ
+
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding /ToUnicode 10 0 R >>
+endobj
+
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /ToUnicode 10 0 R >>
+endobj
+
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Contents 6 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+
+6 0 obj
+<< /Length 8851 >>
+stream
+0.145 0.388 0.922 rg
+BT /F2 16 Tf 36.00 780.89 Td (Documentación de Testing — Sistema de Gestión de Citas SENA) Tj ET
+0.75 w 0.145 0.388 0.922 RG
+36.00 774.89 m 559.28 774.89 l S
+0.145 0.388 0.922 rg
+BT /F2 18 Tf 36.00 730.89 Td (Documentación de Testing) Tj ET
+0.145 0.388 0.922 rg
+BT /F2 14 Tf 36.00 691.49 Td (Sistema de Gestión de Citas SENA) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 239.15 669.29 Td (Versión 2.0 | Julio 2026) Tj ET
+0.145 0.388 0.922 rg
+BT /F2 18 Tf 36.00 629.29 Td (1. Estrategia de Testing) Tj ET
+0.976 0.980 0.988 rg
+36.00 598.89 523.28 15.00 re f
+0.75 w 0.820 0.835 0.859 RG
+36.00 598.89 m 559.28 598.89 l S
+0.216 0.255 0.318 rg
+q 36.00 598.89 62.79 15.00 re W n
+BT /F2 8 Tf 39.00 602.89 Td (Nivel) Tj ET
+Q
+q 98.79 598.89 167.45 15.00 re W n
+BT /F2 8 Tf 101.79 602.89 Td (Tipo) Tj ET
+Q
+q 266.24 598.89 94.19 15.00 re W n
+BT /F2 8 Tf 269.24 602.89 Td (Herramienta) Tj ET
+Q
+q 360.43 598.89 104.66 15.00 re W n
+BT /F2 8 Tf 417.21 602.89 Td (Cobertura) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 586.89 m 559.28 586.89 l S
+0.216 0.255 0.318 rg
+q 36.00 586.89 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 589.89 Td (1) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 586.89 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 589.89 Td (Unitarios) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 586.89 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 589.89 Td (Vitest) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 360.43 586.89 104.66 12.00 re W n
+BT /F1 7.5 Tf 366.15 589.89 Td (Hooks, utilidades, esquemas) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 562.39 m 559.28 562.39 l S
+0.216 0.255 0.318 rg
+q 36.00 562.39 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 565.39 Td (2) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 562.39 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 565.39 Td (Integración) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 562.39 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 577.89 Td (Vitest + Testing) Tj ET
+Q
+q 266.24 562.39 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 568.14 Td (Library) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 360.43 562.39 104.66 24.50 re W n
+BT /F1 7.5 Tf 397.30 565.39 Td (Componentes React) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 550.39 m 559.28 550.39 l S
+0.216 0.255 0.318 rg
+q 36.00 550.39 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 553.39 Td (3) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 550.39 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 553.39 Td (E2E) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 550.39 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 553.39 Td (Playwright) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 360.43 550.39 104.66 12.00 re W n
+BT /F1 7.5 Tf 402.40 553.39 Td (Flujos completos) Tj ET
+Q
+0.145 0.388 0.922 rg
+BT /F2 18 Tf 36.00 512.39 Td (2. Tests Unitarios) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 486.99 Td (Comandos: npm run test | npm run test:coverage) Tj ET
+0.976 0.980 0.988 rg
+36.00 463.99 523.28 15.00 re f
+0.75 w 0.820 0.835 0.859 RG
+36.00 463.99 m 559.28 463.99 l S
+0.216 0.255 0.318 rg
+q 36.00 463.99 62.79 15.00 re W n
+BT /F2 8 Tf 39.00 467.99 Td (Archivo) Tj ET
+Q
+q 98.79 463.99 167.45 15.00 re W n
+BT /F2 8 Tf 101.79 467.99 Td (Descripción) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 439.49 m 559.28 439.49 l S
+0.216 0.255 0.318 rg
+q 36.00 439.49 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 454.99 Td (useAppointment) Tj ET
+Q
+q 36.00 439.49 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 445.24 Td (s.test.js) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 439.49 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 442.49 Td (Tests del hook de citas) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 414.99 m 559.28 414.99 l S
+0.216 0.255 0.318 rg
+q 36.00 414.99 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 430.49 Td (appointment.sch) Tj ET
+Q
+q 36.00 414.99 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 420.74 Td (ema.test.js) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 414.99 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 417.99 Td (Tests de validación Zod) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 390.49 m 559.28 390.49 l S
+0.216 0.255 0.318 rg
+q 36.00 390.49 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 405.99 Td (ErrorBoundary.) Tj ET
+Q
+q 36.00 390.49 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 396.24 Td (test.jsx) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 390.49 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 393.49 Td (Tests del ErrorBoundary) Tj ET
+Q
+0.145 0.388 0.922 rg
+BT /F2 18 Tf 36.00 352.49 Td (3. Tests E2E \(Playwright\)) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 327.09 Td (Comando: npm run test:e2e) Tj ET
+0.976 0.980 0.988 rg
+36.00 304.09 523.28 15.00 re f
+0.75 w 0.820 0.835 0.859 RG
+36.00 304.09 m 559.28 304.09 l S
+0.216 0.255 0.318 rg
+q 36.00 304.09 62.79 15.00 re W n
+BT /F2 8 Tf 39.00 308.09 Td (Archivo) Tj ET
+Q
+q 98.79 304.09 167.45 15.00 re W n
+BT /F2 8 Tf 101.79 308.09 Td (Descripción) Tj ET
+Q
+q 266.24 304.09 94.19 15.00 re W n
+BT /F2 8 Tf 269.24 308.09 Td (Tests) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 279.59 m 559.28 279.59 l S
+0.216 0.255 0.318 rg
+q 36.00 279.59 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 295.09 Td (01-public-pages.) Tj ET
+Q
+q 36.00 279.59 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 285.34 Td (spec.js) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 279.59 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 282.59 Td (Páginas públicas) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 279.59 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 282.59 Td (8) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 255.09 m 559.28 255.09 l S
+0.216 0.255 0.318 rg
+q 36.00 255.09 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 270.59 Td (02-authenticati) Tj ET
+Q
+q 36.00 255.09 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 260.84 Td (on.spec.js) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 255.09 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 258.09 Td (Autenticación) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 255.09 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 258.09 Td (6) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 230.59 m 559.28 230.59 l S
+0.216 0.255 0.318 rg
+q 36.00 230.59 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 246.09 Td (03-dashboard.sp) Tj ET
+Q
+q 36.00 230.59 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 236.34 Td (ec.js) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 230.59 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 233.59 Td (Dashboard aprendiz) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 230.59 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 233.59 Td (5) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 206.09 m 559.28 206.09 l S
+0.216 0.255 0.318 rg
+q 36.00 206.09 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 221.59 Td (04-navigation.s) Tj ET
+Q
+q 36.00 206.09 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 211.84 Td (pec.js) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 206.09 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 209.09 Td (Navegación) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 206.09 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 209.09 Td (7) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 181.59 m 559.28 181.59 l S
+0.216 0.255 0.318 rg
+q 36.00 181.59 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 197.09 Td (05-professional) Tj ET
+Q
+q 36.00 181.59 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 187.34 Td (.spec.js) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 181.59 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 184.59 Td (Panel profesional) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 181.59 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 184.59 Td (6) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 157.09 m 559.28 157.09 l S
+0.216 0.255 0.318 rg
+q 36.00 157.09 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 172.59 Td (06-coordination) Tj ET
+Q
+q 36.00 157.09 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 162.84 Td (.spec.js) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 157.09 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 160.09 Td (Panel coordinación) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 157.09 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 160.09 Td (4) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 145.09 m 559.28 145.09 l S
+0.216 0.255 0.318 rg
+q 36.00 145.09 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 148.09 Td (07-admin.spec.js) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 145.09 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 148.09 Td (Panel administración) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 145.09 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 148.09 Td (8) Tj ET
+Q
+0.145 0.388 0.922 rg
+BT /F2 18 Tf 36.00 107.09 Td (4. Cobertura) Tj ET
+0.976 0.980 0.988 rg
+36.00 76.69 523.28 15.00 re f
+0.75 w 0.820 0.835 0.859 RG
+36.00 76.69 m 559.28 76.69 l S
+0.216 0.255 0.318 rg
+q 36.00 76.69 62.79 15.00 re W n
+BT /F2 8 Tf 39.00 80.69 Td (Componente) Tj ET
+Q
+q 98.79 76.69 167.45 15.00 re W n
+BT /F2 8 Tf 101.79 80.69 Td (Cobertura) Tj ET
+Q
+q 266.24 76.69 94.19 15.00 re W n
+BT /F2 8 Tf 269.24 80.69 Td (Estado) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 64.69 m 559.28 64.69 l S
+0.216 0.255 0.318 rg
+q 36.00 64.69 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 67.69 Td (Hooks) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 64.69 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 67.69 Td (85%) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 64.69 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 67.69 Td (?) Tj ET
+Q
+0.612 0.639 0.682 rg
+BT /F1 7 Tf 36.00 30.00 Td (Documentación de Testing — Sistema de Gestión de Citas SENA v2.0) Tj ET
+BT /F1 7 Tf 549.55 30.00 Td (1/2) Tj ET
+endstream
+endobj
+
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Contents 8 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+
+8 0 obj
+<< /Length 2020 >>
+stream
+0.976 0.980 0.988 rg
+36.00 781.89 523.28 15.00 re f
+0.75 w 0.820 0.835 0.859 RG
+36.00 781.89 m 559.28 781.89 l S
+0.216 0.255 0.318 rg
+q 36.00 781.89 62.79 15.00 re W n
+BT /F2 8 Tf 39.00 785.89 Td (Componente) Tj ET
+Q
+q 98.79 781.89 167.45 15.00 re W n
+BT /F2 8 Tf 101.79 785.89 Td (Cobertura) Tj ET
+Q
+q 266.24 781.89 94.19 15.00 re W n
+BT /F2 8 Tf 269.24 785.89 Td (Estado) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 769.89 m 559.28 769.89 l S
+0.216 0.255 0.318 rg
+q 36.00 769.89 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 772.89 Td (Esquemas Zod) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 769.89 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 772.89 Td (95%) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 769.89 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 772.89 Td (?) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 757.89 m 559.28 757.89 l S
+0.216 0.255 0.318 rg
+q 36.00 757.89 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 760.89 Td (Componentes UI) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 757.89 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 760.89 Td (70%) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 757.89 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 760.89 Td (??) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 745.89 m 559.28 745.89 l S
+0.216 0.255 0.318 rg
+q 36.00 745.89 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 748.89 Td (Repositorios) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 745.89 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 748.89 Td (60%) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 745.89 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 748.89 Td (??) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 733.89 m 559.28 733.89 l S
+0.216 0.255 0.318 rg
+q 36.00 733.89 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 736.89 Td (Flujos E2E) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 733.89 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 736.89 Td (90%) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 733.89 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 736.89 Td (?) Tj ET
+Q
+0.612 0.639 0.682 rg
+BT /F1 7 Tf 36.00 30.00 Td (Documentación de Testing — Sistema de Gestión de Citas SENA v2.0) Tj ET
+BT /F1 7 Tf 549.55 30.00 Td (2/2) Tj ET
+endstream
+endobj
+
+9 0 obj
+<< /Title <FEFF0044006F00630075006D0065006E007400610063006900F3006E002000640065002000540065007300740069006E006700202014002000530069007300740065006D006100200064006500200047006500730074006900F3006E002000640065002000430069007400610073002000530045004E0041> /Producer (pdfnative) /CreationDate (D:20260811184307-05'00') >>
+endobj
+
+10 0 obj
+<< /Length 2988 >>
+stream
+/CIDInit /ProcSet findresource begin
+12 dict begin
+begincmap
+/CIDSystemInfo << /Registry (Adobe) /Ordering (UCS) /Supplement 0 >> def
+/CMapName /Adobe-Identity-UCS def
+/CMapType 2 def
+1 begincodespacerange
+<20> <FF>
+endcodespacerange
+100 beginbfchar
+<20> <0020>
+<21> <0021>
+<22> <0022>
+<23> <0023>
+<24> <0024>
+<25> <0025>
+<26> <0026>
+<27> <0027>
+<28> <0028>
+<29> <0029>
+<2A> <002A>
+<2B> <002B>
+<2C> <002C>
+<2D> <002D>
+<2E> <002E>
+<2F> <002F>
+<30> <0030>
+<31> <0031>
+<32> <0032>
+<33> <0033>
+<34> <0034>
+<35> <0035>
+<36> <0036>
+<37> <0037>
+<38> <0038>
+<39> <0039>
+<3A> <003A>
+<3B> <003B>
+<3C> <003C>
+<3D> <003D>
+<3E> <003E>
+<3F> <003F>
+<40> <0040>
+<41> <0041>
+<42> <0042>
+<43> <0043>
+<44> <0044>
+<45> <0045>
+<46> <0046>
+<47> <0047>
+<48> <0048>
+<49> <0049>
+<4A> <004A>
+<4B> <004B>
+<4C> <004C>
+<4D> <004D>
+<4E> <004E>
+<4F> <004F>
+<50> <0050>
+<51> <0051>
+<52> <0052>
+<53> <0053>
+<54> <0054>
+<55> <0055>
+<56> <0056>
+<57> <0057>
+<58> <0058>
+<59> <0059>
+<5A> <005A>
+<5B> <005B>
+<5C> <005C>
+<5D> <005D>
+<5E> <005E>
+<5F> <005F>
+<60> <0060>
+<61> <0061>
+<62> <0062>
+<63> <0063>
+<64> <0064>
+<65> <0065>
+<66> <0066>
+<67> <0067>
+<68> <0068>
+<69> <0069>
+<6A> <006A>
+<6B> <006B>
+<6C> <006C>
+<6D> <006D>
+<6E> <006E>
+<6F> <006F>
+<70> <0070>
+<71> <0071>
+<72> <0072>
+<73> <0073>
+<74> <0074>
+<75> <0075>
+<76> <0076>
+<77> <0077>
+<78> <0078>
+<79> <0079>
+<7A> <007A>
+<7B> <007B>
+<7C> <007C>
+<7D> <007D>
+<7E> <007E>
+<80> <20AC>
+<82> <201A>
+<83> <0192>
+<84> <201E>
+<85> <2026>
+endbfchar
+100 beginbfchar
+<86> <2020>
+<87> <2021>
+<88> <02C6>
+<89> <2030>
+<8A> <0160>
+<8B> <2039>
+<8C> <0152>
+<8E> <017D>
+<91> <2018>
+<92> <2019>
+<93> <201C>
+<94> <201D>
+<95> <2022>
+<96> <2013>
+<97> <2014>
+<98> <02DC>
+<99> <2122>
+<9A> <0161>
+<9B> <203A>
+<9C> <0153>
+<9E> <017E>
+<9F> <0178>
+<A0> <00A0>
+<A1> <00A1>
+<A2> <00A2>
+<A3> <00A3>
+<A4> <00A4>
+<A5> <00A5>
+<A6> <00A6>
+<A7> <00A7>
+<A8> <00A8>
+<A9> <00A9>
+<AA> <00AA>
+<AB> <00AB>
+<AC> <00AC>
+<AD> <00AD>
+<AE> <00AE>
+<AF> <00AF>
+<B0> <00B0>
+<B1> <00B1>
+<B2> <00B2>
+<B3> <00B3>
+<B4> <00B4>
+<B5> <00B5>
+<B6> <00B6>
+<B7> <00B7>
+<B8> <00B8>
+<B9> <00B9>
+<BA> <00BA>
+<BB> <00BB>
+<BC> <00BC>
+<BD> <00BD>
+<BE> <00BE>
+<BF> <00BF>
+<C0> <00C0>
+<C1> <00C1>
+<C2> <00C2>
+<C3> <00C3>
+<C4> <00C4>
+<C5> <00C5>
+<C6> <00C6>
+<C7> <00C7>
+<C8> <00C8>
+<C9> <00C9>
+<CA> <00CA>
+<CB> <00CB>
+<CC> <00CC>
+<CD> <00CD>
+<CE> <00CE>
+<CF> <00CF>
+<D0> <00D0>
+<D1> <00D1>
+<D2> <00D2>
+<D3> <00D3>
+<D4> <00D4>
+<D5> <00D5>
+<D6> <00D6>
+<D7> <00D7>
+<D8> <00D8>
+<D9> <00D9>
+<DA> <00DA>
+<DB> <00DB>
+<DC> <00DC>
+<DD> <00DD>
+<DE> <00DE>
+<DF> <00DF>
+<E0> <00E0>
+<E1> <00E1>
+<E2> <00E2>
+<E3> <00E3>
+<E4> <00E4>
+<E5> <00E5>
+<E6> <00E6>
+<E7> <00E7>
+<E8> <00E8>
+<E9> <00E9>
+<EA> <00EA>
+<EB> <00EB>
+<EC> <00EC>
+<ED> <00ED>
+endbfchar
+18 beginbfchar
+<EE> <00EE>
+<EF> <00EF>
+<F0> <00F0>
+<F1> <00F1>
+<F2> <00F2>
+<F3> <00F3>
+<F4> <00F4>
+<F5> <00F5>
+<F6> <00F6>
+<F7> <00F7>
+<F8> <00F8>
+<F9> <00F9>
+<FA> <00FA>
+<FB> <00FB>
+<FC> <00FC>
+<FD> <00FD>
+<FE> <00FE>
+<FF> <00FF>
+endbfchar
+endcmap
+CMapName currentdict /CMap defineresource pop
+end
+end
+endstream
+endobj
+
+xref
+0 11
+0000000000 65535 f 
+0000000016 00000 n 
+0000000066 00000 n 
+0000000130 00000 n 
+0000000246 00000 n 
+0000000367 00000 n 
+0000000510 00000 n 
+0000009414 00000 n 
+0000009557 00000 n 
+0000011630 00000 n 
+0000011964 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R /Info 9 0 R /ID [<DBE6421C804B9E8E2EC6FEB102F55CE5> <DBE6421C804B9E8E2EC6FEB102F55CE5>] >>
+startxref
+15006
+%%EOF

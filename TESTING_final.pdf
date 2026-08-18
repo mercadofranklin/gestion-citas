@@ -1,0 +1,2249 @@
+%PDF-1.4
+%âãÏÓ
+
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R] /Count 9 >>
+endobj
+
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding /ToUnicode 24 0 R >>
+endobj
+
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /ToUnicode 24 0 R >>
+endobj
+
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Contents 6 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+
+6 0 obj
+<< /Length 7433 >>
+stream
+0.145 0.388 0.922 rg
+BT /F2 16 Tf 36.00 780.89 Td (Documentación de Testing — Sistema de Gestión de Citas SENA) Tj ET
+0.75 w 0.145 0.388 0.922 RG
+36.00 774.89 m 559.28 774.89 l S
+0.145 0.388 0.922 rg
+BT /F2 18 Tf 36.00 730.89 Td (Documentación de Testing) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 705.49 Td (Sistema de Gestión de Citas SENA) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 687.49 Td (Framework: Playwright | Tipo: E2E | Julio 2026) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 669.49 Td () Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 169.76 651.49 Td (??????????????????????????????????????????????) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 633.49 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 14 Tf 36.00 601.49 Td (1. Qué es este documento) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 579.29 Td (Este documento describe la suite de pruebas automatizadas del Sistema de Gestión de Citas.) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 561.29 Td (Cubre todas las funcionalidades: login, dashboards, navegación, accesibilidad y responsive.) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 543.29 Td (Total: 131 pruebas en 7 archivos.) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 525.29 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 14 Tf 36.00 493.29 Td (2. Cómo ejecutar los tests) Tj ET
+0.976 0.980 0.988 rg
+36.00 466.09 523.28 15.00 re f
+0.75 w 0.820 0.835 0.859 RG
+36.00 466.09 m 559.28 466.09 l S
+0.216 0.255 0.318 rg
+q 36.00 466.09 62.79 15.00 re W n
+BT /F2 8 Tf 39.00 470.09 Td (Comando) Tj ET
+Q
+q 98.79 466.09 167.45 15.00 re W n
+BT /F2 8 Tf 101.79 470.09 Td (Qué hace) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 454.09 m 559.28 454.09 l S
+0.216 0.255 0.318 rg
+q 36.00 454.09 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 457.09 Td (npm run test) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 454.09 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 457.09 Td (Ejecuta todos los tests \(131 pruebas\)) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 442.09 m 559.28 442.09 l S
+0.216 0.255 0.318 rg
+q 36.00 442.09 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 445.09 Td (npm run test:ui) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 442.09 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 445.09 Td (Abre interfaz gráfica para depurar) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 417.59 m 559.28 417.59 l S
+0.216 0.255 0.318 rg
+q 36.00 417.59 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 433.09 Td (npm run) Tj ET
+Q
+q 36.00 417.59 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 423.34 Td (test:report) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 417.59 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 420.59 Td (Abre reporte HTML con resultados) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 393.09 m 559.28 393.09 l S
+0.216 0.255 0.318 rg
+q 36.00 393.09 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 408.59 Td (npm run) Tj ET
+Q
+q 36.00 393.09 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 398.84 Td (test:install) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 393.09 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 396.09 Td (Descarga navegadores \(primera vez\)) Tj ET
+Q
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 377.09 Td () Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 359.09 Td (Ejecución selectiva:) Tj ET
+0.976 0.980 0.988 rg
+36.00 336.09 523.28 15.00 re f
+0.75 w 0.820 0.835 0.859 RG
+36.00 336.09 m 559.28 336.09 l S
+0.216 0.255 0.318 rg
+q 36.00 336.09 62.79 15.00 re W n
+BT /F2 8 Tf 39.00 340.09 Td (Comando) Tj ET
+Q
+q 98.79 336.09 167.45 15.00 re W n
+BT /F2 8 Tf 101.79 340.09 Td (Qué hace) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 292.09 m 559.28 292.09 l S
+0.216 0.255 0.318 rg
+q 36.00 292.09 62.79 44.00 re W n
+BT /F1 7.5 Tf 39.00 327.09 Td (npx playwright) Tj ET
+Q
+q 36.00 292.09 62.79 44.00 re W n
+BT /F1 7.5 Tf 39.00 317.34 Td (test) Tj ET
+Q
+q 36.00 292.09 62.79 44.00 re W n
+BT /F1 7.5 Tf 39.00 307.59 Td (tests/01-public-) Tj ET
+Q
+q 36.00 292.09 62.79 44.00 re W n
+BT /F1 7.5 Tf 39.00 297.84 Td (pages.spec.js) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 292.09 167.45 44.00 re W n
+BT /F1 7.5 Tf 101.79 295.09 Td (Solo un archivo) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 267.59 m 559.28 267.59 l S
+0.216 0.255 0.318 rg
+q 36.00 267.59 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 283.09 Td (npx playwright) Tj ET
+Q
+q 36.00 267.59 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 273.34 Td (test -g "Login") Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 267.59 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 270.59 Td (Solo tests con 'Login' en el nombre) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 223.59 m 559.28 223.59 l S
+0.216 0.255 0.318 rg
+q 36.00 223.59 62.79 44.00 re W n
+BT /F1 7.5 Tf 39.00 258.59 Td (npx playwright) Tj ET
+Q
+q 36.00 223.59 62.79 44.00 re W n
+BT /F1 7.5 Tf 39.00 248.84 Td (test) Tj ET
+Q
+q 36.00 223.59 62.79 44.00 re W n
+BT /F1 7.5 Tf 39.00 239.09 Td (--project=chrom) Tj ET
+Q
+q 36.00 223.59 62.79 44.00 re W n
+BT /F1 7.5 Tf 39.00 229.34 Td (ium) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 223.59 167.45 44.00 re W n
+BT /F1 7.5 Tf 101.79 226.59 Td (Solo en Chromium) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 199.09 m 559.28 199.09 l S
+0.216 0.255 0.318 rg
+q 36.00 199.09 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 214.59 Td (npx playwright) Tj ET
+Q
+q 36.00 199.09 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 204.84 Td (test --headed) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 199.09 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 202.09 Td (Muestra el navegador) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 174.59 m 559.28 174.59 l S
+0.216 0.255 0.318 rg
+q 36.00 174.59 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 190.09 Td (npx playwright) Tj ET
+Q
+q 36.00 174.59 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 180.34 Td (test --debug) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 174.59 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 177.59 Td (Modo depuración paso a paso) Tj ET
+Q
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 158.59 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 14 Tf 36.00 126.59 Td (3. Navegadores soportados) Tj ET
+0.976 0.980 0.988 rg
+36.00 99.39 523.28 15.00 re f
+0.75 w 0.820 0.835 0.859 RG
+36.00 99.39 m 559.28 99.39 l S
+0.216 0.255 0.318 rg
+q 36.00 99.39 62.79 15.00 re W n
+BT /F2 8 Tf 39.00 103.39 Td (Proyecto) Tj ET
+Q
+q 98.79 99.39 167.45 15.00 re W n
+BT /F2 8 Tf 101.79 103.39 Td (Dispositivo) Tj ET
+Q
+q 266.24 99.39 94.19 15.00 re W n
+BT /F2 8 Tf 269.24 103.39 Td (Viewport) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 87.39 m 559.28 87.39 l S
+0.216 0.255 0.318 rg
+q 36.00 87.39 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 90.39 Td (chromium) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 87.39 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 90.39 Td (Desktop Chrome) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 87.39 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 90.39 Td (1280×720) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 75.39 m 559.28 75.39 l S
+0.216 0.255 0.318 rg
+q 36.00 75.39 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 78.39 Td (firefox) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 75.39 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 78.39 Td (Desktop Firefox) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 75.39 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 78.39 Td (1280×720) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 63.39 m 559.28 63.39 l S
+0.216 0.255 0.318 rg
+q 36.00 63.39 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 66.39 Td (mobile-chrome) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 63.39 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 66.39 Td (Pixel 5) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 63.39 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 66.39 Td (393×851) Tj ET
+Q
+0.612 0.639 0.682 rg
+BT /F1 7 Tf 36.00 30.00 Td (Sistema de Gestión de Citas SENA — Testing E2E — Julio 2026) Tj ET
+BT /F1 7 Tf 549.55 30.00 Td (1/9) Tj ET
+endstream
+endobj
+
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Contents 8 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+
+8 0 obj
+<< /Length 7880 >>
+stream
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 786.89 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 14 Tf 36.00 754.89 Td (4. Estructura de archivos) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 732.69 Td (tests/) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 714.69 Td (  helpers.js .................... Funciones auxiliares \(login, logout, etc.\)) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 696.69 Td (  01-public-pages.spec.js ...... Páginas públicas \(25 tests\)) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 678.69 Td (  02-authentication.spec.js .... Autenticación \(19 tests\)) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 660.69 Td (  03-dashboard.spec.js ......... Dashboard aprendiz \(24 tests\)) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 642.69 Td (  04-navigation-accessibility.. Navegación y accesibilidad \(16 tests\)) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 624.69 Td (  05-professional.spec.js ...... Dashboards profesionales \(15 tests\)) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 606.69 Td (  06-coordination.spec.js ...... Dashboard coordinación \(15 tests\)) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 588.69 Td (  07-admin.spec.js ............. Dashboard admin \(17 tests\)) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 570.69 Td () Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 552.69 Td (Total: 131 pruebas E2E) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 534.69 Td () Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 169.76 516.69 Td (??????????????????????????????????????????????) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 498.69 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 14 Tf 36.00 466.69 Td (5. Detalle de cada archivo de tests) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 444.49 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11 Tf 36.00 417.49 Td (5.1 Páginas Públicas \(01-public-pages.spec.js\) — 25 tests) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 398.19 Td (Prueba todas las páginas que no requieren login.) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 380.19 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11 Tf 36.00 353.19 Td (Login) Tj ET
+0.976 0.980 0.988 rg
+36.00 328.89 523.28 15.00 re f
+0.75 w 0.820 0.835 0.859 RG
+36.00 328.89 m 559.28 328.89 l S
+0.216 0.255 0.318 rg
+q 36.00 328.89 62.79 15.00 re W n
+BT /F2 8 Tf 39.00 332.89 Td (#) Tj ET
+Q
+q 98.79 328.89 167.45 15.00 re W n
+BT /F2 8 Tf 101.79 332.89 Td (Test) Tj ET
+Q
+q 266.24 328.89 94.19 15.00 re W n
+BT /F2 8 Tf 269.24 332.89 Td (Qué verifica) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 304.39 m 559.28 304.39 l S
+0.216 0.255 0.318 rg
+q 36.00 304.39 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 307.39 Td (1) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 304.39 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 307.39 Td (Formulario completo) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 304.39 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 319.89 Td (Campos email, password,) Tj ET
+Q
+q 266.24 304.39 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 310.14 Td (botón Entrar, enlaces) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 279.89 m 559.28 279.89 l S
+0.216 0.255 0.318 rg
+q 36.00 279.89 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 282.89 Td (2) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 279.89 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 282.89 Td (Campo email acepta texto) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 279.89 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 295.39 Td (Input funciona) Tj ET
+Q
+q 266.24 279.89 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 285.64 Td (correctamente) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 267.89 m 559.28 267.89 l S
+0.216 0.255 0.318 rg
+q 36.00 267.89 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 270.89 Td (3) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 267.89 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 270.89 Td (Contraseña oculta por defecto) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 267.89 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 270.89 Td (type='password') Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 243.39 m 559.28 243.39 l S
+0.216 0.255 0.318 rg
+q 36.00 243.39 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 246.39 Td (4) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 243.39 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 246.39 Td (Toggle mostrar/ocultar) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 243.39 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 258.89 Td (Alterna entre password) Tj ET
+Q
+q 266.24 243.39 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 249.14 Td (y text) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 231.39 m 559.28 231.39 l S
+0.216 0.255 0.318 rg
+q 36.00 231.39 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 234.39 Td (5) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 231.39 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 234.39 Td (Validación con campos vacíos) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 231.39 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 234.39 Td (aria-invalid='true') Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 219.39 m 559.28 219.39 l S
+0.216 0.255 0.318 rg
+q 36.00 219.39 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 222.39 Td (6) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 219.39 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 222.39 Td (Credenciales inválidas) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 219.39 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 222.39 Td (Muestra mensaje de error) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 207.39 m 559.28 207.39 l S
+0.216 0.255 0.318 rg
+q 36.00 207.39 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 210.39 Td (7) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 207.39 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 210.39 Td (Estado de carga del botón) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 207.39 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 210.39 Td (Cambia texto al enviar) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 195.39 m 559.28 195.39 l S
+0.216 0.255 0.318 rg
+q 36.00 195.39 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 198.39 Td (8) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 195.39 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 198.39 Td (Link a recuperar contraseña) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 195.39 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 198.39 Td (Navega a /recuperar) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 183.39 m 559.28 183.39 l S
+0.216 0.255 0.318 rg
+q 36.00 183.39 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 186.39 Td (9) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 183.39 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 186.39 Td (Link a registro) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 183.39 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 186.39 Td (Navega a /register) Tj ET
+Q
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 167.39 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11 Tf 36.00 140.39 Td (Registro) Tj ET
+0.976 0.980 0.988 rg
+36.00 116.09 523.28 15.00 re f
+0.75 w 0.820 0.835 0.859 RG
+36.00 116.09 m 559.28 116.09 l S
+0.216 0.255 0.318 rg
+q 36.00 116.09 62.79 15.00 re W n
+BT /F2 8 Tf 39.00 120.09 Td (#) Tj ET
+Q
+q 98.79 116.09 167.45 15.00 re W n
+BT /F2 8 Tf 101.79 120.09 Td (Test) Tj ET
+Q
+q 266.24 116.09 94.19 15.00 re W n
+BT /F2 8 Tf 269.24 120.09 Td (Qué verifica) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 91.59 m 559.28 91.59 l S
+0.216 0.255 0.318 rg
+q 36.00 91.59 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 94.59 Td (1) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 91.59 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 94.59 Td (Formulario visible) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 91.59 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 107.09 Td (Formulario de registro) Tj ET
+Q
+q 266.24 91.59 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 97.34 Td (carga) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 67.09 m 559.28 67.09 l S
+0.216 0.255 0.318 rg
+q 36.00 67.09 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 70.09 Td (2) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 67.09 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 70.09 Td (Campos requeridos) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 67.09 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 82.59 Td (Al menos 1 campo) Tj ET
+Q
+q 266.24 67.09 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 72.84 Td (required) Tj ET
+Q
+0.612 0.639 0.682 rg
+BT /F1 7 Tf 36.00 30.00 Td (Sistema de Gestión de Citas SENA — Testing E2E — Julio 2026) Tj ET
+BT /F1 7 Tf 549.55 30.00 Td (2/9) Tj ET
+endstream
+endobj
+
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Contents 10 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+
+10 0 obj
+<< /Length 12335 >>
+stream
+0.976 0.980 0.988 rg
+36.00 781.89 523.28 15.00 re f
+0.75 w 0.820 0.835 0.859 RG
+36.00 781.89 m 559.28 781.89 l S
+0.216 0.255 0.318 rg
+q 36.00 781.89 62.79 15.00 re W n
+BT /F2 8 Tf 39.00 785.89 Td (#) Tj ET
+Q
+q 98.79 781.89 167.45 15.00 re W n
+BT /F2 8 Tf 101.79 785.89 Td (Test) Tj ET
+Q
+q 266.24 781.89 94.19 15.00 re W n
+BT /F2 8 Tf 269.24 785.89 Td (Qué verifica) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 757.39 m 559.28 757.39 l S
+0.216 0.255 0.318 rg
+q 36.00 757.39 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 760.39 Td (3) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 757.39 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 760.39 Td (Link a login) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 757.39 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 772.89 Td (Navega desde registro a) Tj ET
+Q
+q 266.24 757.39 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 763.14 Td (login) Tj ET
+Q
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 741.39 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11 Tf 36.00 714.39 Td (Recuperación y otros) Tj ET
+0.976 0.980 0.988 rg
+36.00 690.09 523.28 15.00 re f
+0.75 w 0.820 0.835 0.859 RG
+36.00 690.09 m 559.28 690.09 l S
+0.216 0.255 0.318 rg
+q 36.00 690.09 62.79 15.00 re W n
+BT /F2 8 Tf 39.00 694.09 Td (#) Tj ET
+Q
+q 98.79 690.09 167.45 15.00 re W n
+BT /F2 8 Tf 101.79 694.09 Td (Test) Tj ET
+Q
+q 266.24 690.09 94.19 15.00 re W n
+BT /F2 8 Tf 269.24 694.09 Td (Qué verifica) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 665.59 m 559.28 665.59 l S
+0.216 0.255 0.318 rg
+q 36.00 665.59 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 668.59 Td (1) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 665.59 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 668.59 Td (Recuperar: formulario visible) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 665.59 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 681.09 Td (Heading 'recuperar') Tj ET
+Q
+q 266.24 665.59 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 671.34 Td (visible) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 653.59 m 559.28 653.59 l S
+0.216 0.255 0.318 rg
+q 36.00 653.59 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 656.59 Td (2) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 653.59 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 656.59 Td (Recuperar: campo email) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 653.59 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 656.59 Td (Input email presente) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 641.59 m 559.28 641.59 l S
+0.216 0.255 0.318 rg
+q 36.00 641.59 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 644.59 Td (3) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 641.59 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 644.59 Td (Recuperar: link a login) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 641.59 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 644.59 Td (Navega de vuelta) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 629.59 m 559.28 629.59 l S
+0.216 0.255 0.318 rg
+q 36.00 629.59 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 632.59 Td (4) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 629.59 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 632.59 Td (ResetPassword carga) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 629.59 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 632.59 Td (Heading visible) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 605.09 m 559.28 605.09 l S
+0.216 0.255 0.318 rg
+q 36.00 605.09 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 608.09 Td (5) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 605.09 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 608.09 Td (Unauthorized: mensaje) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 605.09 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 620.59 Td (Texto 'acceso' o) Tj ET
+Q
+q 266.24 605.09 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 610.84 Td ('autoriz') Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 593.09 m 559.28 593.09 l S
+0.216 0.255 0.318 rg
+q 36.00 593.09 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 596.09 Td (6) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 593.09 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 596.09 Td (Unauthorized: link login) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 593.09 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 596.09 Td (Enlace visible) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 581.09 m 559.28 581.09 l S
+0.216 0.255 0.318 rg
+q 36.00 581.09 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 584.09 Td (7) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 581.09 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 584.09 Td (404: muestra número) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 581.09 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 584.09 Td (Texto '404' visible) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 556.59 m 559.28 556.59 l S
+0.216 0.255 0.318 rg
+q 36.00 556.59 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 559.59 Td (8) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 556.59 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 559.59 Td (404: muestra mensaje) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 556.59 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 572.09 Td ('no encontrada' o 'not) Tj ET
+Q
+q 266.24 556.59 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 562.34 Td (found') Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 532.09 m 559.28 532.09 l S
+0.216 0.255 0.318 rg
+q 36.00 532.09 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 535.09 Td (9) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 532.09 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 535.09 Td (Navegación completa sin sesión) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 532.09 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 547.59 Td (Todas las rutas) Tj ET
+Q
+q 266.24 532.09 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 537.84 Td (públicas funcionan) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 507.59 m 559.28 507.59 l S
+0.216 0.255 0.318 rg
+q 36.00 507.59 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 510.59 Td (10) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 507.59 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 510.59 Td (Sin pantalla en blanco) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 507.59 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 523.09 Td (Cada ruta tiene) Tj ET
+Q
+q 266.24 507.59 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 513.34 Td (contenido) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 483.09 m 559.28 483.09 l S
+0.216 0.255 0.318 rg
+q 36.00 483.09 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 486.09 Td (11-13) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 483.09 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 486.09 Td (Sin errores JS) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 483.09 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 498.59 Td (Login, register,) Tj ET
+Q
+q 266.24 483.09 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 488.84 Td (recuperar sin errores) Tj ET
+Q
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 467.09 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11 Tf 36.00 440.09 Td (5.2 Autenticación \(02-authentication.spec.js\) — 19 tests) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 420.79 Td (Prueba login, logout, protección de rutas y persistencia de sesión.) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 402.79 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11 Tf 36.00 375.79 Td (Login exitoso) Tj ET
+0.976 0.980 0.988 rg
+36.00 351.49 523.28 15.00 re f
+0.75 w 0.820 0.835 0.859 RG
+36.00 351.49 m 559.28 351.49 l S
+0.216 0.255 0.318 rg
+q 36.00 351.49 62.79 15.00 re W n
+BT /F2 8 Tf 39.00 355.49 Td (#) Tj ET
+Q
+q 98.79 351.49 167.45 15.00 re W n
+BT /F2 8 Tf 101.79 355.49 Td (Test) Tj ET
+Q
+q 266.24 351.49 94.19 15.00 re W n
+BT /F2 8 Tf 269.24 355.49 Td (Qué verifica) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 339.49 m 559.28 339.49 l S
+0.216 0.255 0.318 rg
+q 36.00 339.49 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 342.49 Td (1) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 339.49 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 342.49 Td (Aprendiz ? /dashboard) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 339.49 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 342.49 Td (Redirección correcta) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 314.99 m 559.28 314.99 l S
+0.216 0.255 0.318 rg
+q 36.00 314.99 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 317.99 Td (2) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 314.99 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 317.99 Td (Header con usuario) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 314.99 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 330.49 Td (Nombre visible después) Tj ET
+Q
+q 266.24 314.99 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 320.74 Td (del login) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 302.99 m 559.28 302.99 l S
+0.216 0.255 0.318 rg
+q 36.00 302.99 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 305.99 Td (3) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 302.99 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 305.99 Td (Sin errores en consola) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 302.99 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 305.99 Td (No hay errores críticos) Tj ET
+Q
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 286.99 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11 Tf 36.00 259.99 Td (Login fallido) Tj ET
+0.976 0.980 0.988 rg
+36.00 235.69 523.28 15.00 re f
+0.75 w 0.820 0.835 0.859 RG
+36.00 235.69 m 559.28 235.69 l S
+0.216 0.255 0.318 rg
+q 36.00 235.69 62.79 15.00 re W n
+BT /F2 8 Tf 39.00 239.69 Td (#) Tj ET
+Q
+q 98.79 235.69 167.45 15.00 re W n
+BT /F2 8 Tf 101.79 239.69 Td (Test) Tj ET
+Q
+q 266.24 235.69 94.19 15.00 re W n
+BT /F2 8 Tf 269.24 239.69 Td (Qué verifica) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 223.69 m 559.28 223.69 l S
+0.216 0.255 0.318 rg
+q 36.00 223.69 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 226.69 Td (1) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 223.69 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 226.69 Td (Email inexistente) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 223.69 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 226.69 Td (Permanece en /login) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 211.69 m 559.28 211.69 l S
+0.216 0.255 0.318 rg
+q 36.00 211.69 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 214.69 Td (2) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 211.69 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 214.69 Td (Contraseña incorrecta) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 211.69 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 214.69 Td (Permanece en /login) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 199.69 m 559.28 199.69 l S
+0.216 0.255 0.318 rg
+q 36.00 199.69 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 202.69 Td (3) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 199.69 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 202.69 Td (Campos vacíos) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 199.69 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 202.69 Td (No envía formulario) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 187.69 m 559.28 187.69 l S
+0.216 0.255 0.318 rg
+q 36.00 187.69 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 190.69 Td (4) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 187.69 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 190.69 Td (Email formato inválido) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 187.69 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 190.69 Td (aria-invalid='true') Tj ET
+Q
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 171.69 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11 Tf 36.00 144.69 Td (Logout) Tj ET
+0.976 0.980 0.988 rg
+36.00 120.39 523.28 15.00 re f
+0.75 w 0.820 0.835 0.859 RG
+36.00 120.39 m 559.28 120.39 l S
+0.216 0.255 0.318 rg
+q 36.00 120.39 62.79 15.00 re W n
+BT /F2 8 Tf 39.00 124.39 Td (#) Tj ET
+Q
+q 98.79 120.39 167.45 15.00 re W n
+BT /F2 8 Tf 101.79 124.39 Td (Test) Tj ET
+Q
+q 266.24 120.39 94.19 15.00 re W n
+BT /F2 8 Tf 269.24 124.39 Td (Qué verifica) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 108.39 m 559.28 108.39 l S
+0.216 0.255 0.318 rg
+q 36.00 108.39 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 111.39 Td (1) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 108.39 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 111.39 Td (Logout ? /login) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 108.39 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 111.39 Td (Redirección correcta) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 83.89 m 559.28 83.89 l S
+0.216 0.255 0.318 rg
+q 36.00 83.89 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 86.89 Td (2) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 83.89 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 86.89 Td (Limpia estado) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 83.89 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 99.39 Td (No hay datos de) Tj ET
+Q
+q 266.24 83.89 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 89.64 Td (dashboard) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 59.39 m 559.28 59.39 l S
+0.216 0.255 0.318 rg
+q 36.00 59.39 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 62.39 Td (3) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 59.39 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 62.39 Td (Rutas inaccesibles) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 59.39 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 74.89 Td (/dashboard redirige a) Tj ET
+Q
+q 266.24 59.39 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 65.14 Td (/login) Tj ET
+Q
+0.612 0.639 0.682 rg
+BT /F1 7 Tf 36.00 30.00 Td (Sistema de Gestión de Citas SENA — Testing E2E — Julio 2026) Tj ET
+BT /F1 7 Tf 549.55 30.00 Td (3/9) Tj ET
+endstream
+endobj
+
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Contents 12 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+
+12 0 obj
+<< /Length 5190 >>
+stream
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 786.89 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11 Tf 36.00 759.89 Td (Protección de rutas \(7 tests\)) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 740.59 Td (Verifica que /dashboard, /admin, /psychology, /nursing, /social-work,) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 722.59 Td (/coordination y / \(raíz\) redirigen a /login sin sesión.) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 704.59 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11 Tf 36.00 677.59 Td (Persistencia \(2 tests\)) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 658.29 Td (La sesión persiste al recargar la página y al navegar entre páginas.) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 640.29 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11 Tf 36.00 613.29 Td (5.3 Dashboard Aprendiz \(03-dashboard.spec.js\) — 24 tests) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 593.99 Td (Prueba el panel principal del aprendiz: estructura, citas, sidebar, responsive.) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 575.99 Td (Requiere login como APRENDIZ.) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 557.99 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11 Tf 36.00 530.99 Td (Estructura del dashboard) Tj ET
+0.976 0.980 0.988 rg
+36.00 506.69 523.28 15.00 re f
+0.75 w 0.820 0.835 0.859 RG
+36.00 506.69 m 559.28 506.69 l S
+0.216 0.255 0.318 rg
+q 36.00 506.69 62.79 15.00 re W n
+BT /F2 8 Tf 39.00 510.69 Td (#) Tj ET
+Q
+q 98.79 506.69 167.45 15.00 re W n
+BT /F2 8 Tf 101.79 510.69 Td (Test) Tj ET
+Q
+q 266.24 506.69 94.19 15.00 re W n
+BT /F2 8 Tf 269.24 510.69 Td (Qué verifica) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 482.19 m 559.28 482.19 l S
+0.216 0.255 0.318 rg
+q 36.00 482.19 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 485.19 Td (1) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 482.19 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 485.19 Td (Header con título) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 482.19 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 497.69 Td ('Mis Citas de) Tj ET
+Q
+q 266.24 482.19 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 487.94 Td (Bienestar' + nombre) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 470.19 m 559.28 470.19 l S
+0.216 0.255 0.318 rg
+q 36.00 470.19 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 473.19 Td (2) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 470.19 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 473.19 Td (Botón nueva cita) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 470.19 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 473.19 Td (Botón visible en header) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 458.19 m 559.28 458.19 l S
+0.216 0.255 0.318 rg
+q 36.00 458.19 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 461.19 Td (3) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 458.19 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 461.19 Td (Avatar del usuario) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 458.19 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 461.19 Td (Iniciales visibles) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 433.69 m 559.28 433.69 l S
+0.216 0.255 0.318 rg
+q 36.00 433.69 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 436.69 Td (4) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 433.69 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 436.69 Td (Cards principales) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 433.69 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 449.19 Td (Resumen, Consejo,) Tj ET
+Q
+q 266.24 433.69 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 439.44 Td (Acciones, Historial) Tj ET
+Q
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 417.69 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11 Tf 36.00 390.69 Td (Próxima cita y resumen) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 371.39 Td (• Tarjeta de próxima cita visible \(si existe\)) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 353.39 Td (• Badge de estado \(Pendiente/Confirmada\)) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 335.39 Td (• Botón cancelar \(si es cancelable\)) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 317.39 Td (• Estadísticas: Total, Pendientes, Completadas) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 299.39 Td (• Los números son numéricos) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 281.39 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11 Tf 36.00 254.39 Td (Acciones rápidas) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 235.09 Td (• Botones 'Nueva Cita' y 'Ver historial' visibles) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 217.09 Td (• 'Nueva Cita' abre modal con formulario) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 199.09 Td (• Modal se cierra con Escape) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 181.09 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11 Tf 36.00 154.09 Td (Historial y sidebar) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 134.79 Td (• Sección 'Historial de Citas' visible) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 116.79 Td (• Cards con fecha \(formato español\) y hora) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 98.79 Td (• Badges de estado visibles) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 80.79 Td (• Click en avatar abre sidebar) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 62.79 Td (• Sidebar muestra: Mi Perfil, Configuración, Cambiar Contraseña, Cerrar Sesión) Tj ET
+0.612 0.639 0.682 rg
+BT /F1 7 Tf 36.00 30.00 Td (Sistema de Gestión de Citas SENA — Testing E2E — Julio 2026) Tj ET
+BT /F1 7 Tf 549.55 30.00 Td (4/9) Tj ET
+endstream
+endobj
+
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Contents 14 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+
+14 0 obj
+<< /Length 3317 >>
+stream
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 786.89 Td (• Sidebar muestra estadísticas del usuario) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 768.89 Td (• Sidebar se cierra con botón y con Escape) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 750.89 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11 Tf 36.00 723.89 Td (Responsive \(3 tests\)) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 704.59 Td (Dashboard usable en móvil \(375px\), tablet \(768px\) y desktop \(1280px\).) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 686.59 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11 Tf 36.00 659.59 Td (5.4 Navegación y Accesibilidad \(04-navigation-accessibility.spec.js\) — 16 tests) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 640.29 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11 Tf 36.00 613.29 Td (Navegación con sesión) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 593.99 Td (• Dashboard carga después del login) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 575.99 Td (• Navegación directa a /dashboard funciona) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 557.99 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11 Tf 36.00 530.99 Td (Manejo de errores) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 511.69 Td (• ErrorBoundary captura errores de renderizado) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 493.69 Td (• React Router no genera errores de navegación) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 475.69 Td (• Sin errores de consola críticos) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 457.69 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11 Tf 36.00 430.69 Td (Accesibilidad básica) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 411.39 Td (• Inputs con labels o aria-labels) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 393.39 Td (• Estructura semántica \(formularios y headings\)) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 375.39 Td (• Botones con texto accesible) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 357.39 Td (• Imágenes con alt text) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 339.39 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11 Tf 36.00 312.39 Td (Navegación por teclado) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 293.09 Td (• Tab navega entre campos del formulario) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 275.09 Td (• Enter envía el formulario) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 257.09 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11 Tf 36.00 230.09 Td (Responsive \(5 tests\)) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 210.79 Td (Login, Register, Unauthorized y 404 funcionan en móvil y tablet.) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 192.79 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11 Tf 36.00 165.79 Td (5.5 Dashboards Profesionales \(05-professional.spec.js\) — 15 tests) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 146.49 Td (Prueba acceso a /psychology, /nursing, /social-work.) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 128.49 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11 Tf 36.00 101.49 Td (Redirección sin sesión) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 82.19 Td (Las 3 rutas profesionales redirigen a /login sin sesión. \(4 tests\)) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 64.19 Td () Tj ET
+0.612 0.639 0.682 rg
+BT /F1 7 Tf 36.00 30.00 Td (Sistema de Gestión de Citas SENA — Testing E2E — Julio 2026) Tj ET
+BT /F1 7 Tf 549.55 30.00 Td (5/9) Tj ET
+endstream
+endobj
+
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Contents 16 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+
+16 0 obj
+<< /Length 3213 >>
+stream
+0.145 0.388 0.922 rg
+BT /F2 11 Tf 36.00 777.89 Td (Acceso denegado para aprendiz) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 758.59 Td (El aprendiz no puede acceder a rutas profesionales.) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 740.59 Td (Redirige a /unauthorized. La sesión se mantiene. \(4 tests\)) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 722.59 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11 Tf 36.00 695.59 Td (Login y responsive) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 676.29 Td (Login funciona, redirección correcta, usable en móvil/tablet/desktop. \(7 tests\)) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 658.29 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11 Tf 36.00 631.29 Td (5.6 Dashboard Coordinación \(06-coordination.spec.js\) — 15 tests) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 611.99 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11 Tf 36.00 584.99 Td (Protección de rutas) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 565.69 Td (• /coordination redirige a /login sin sesión \(3 tests\)) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 547.69 Td (• Aprendiz no puede acceder \(4 tests\)) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 529.69 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11 Tf 36.00 502.69 Td (Navegación y responsive) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 483.39 Td (Login, navegación directa, logout, viewports móvil/tablet/desktop. \(8 tests\)) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 465.39 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11 Tf 36.00 438.39 Td (5.7 Dashboard Admin \(07-admin.spec.js\) — 17 tests) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 419.09 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11 Tf 36.00 392.09 Td (Protección de rutas) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 372.79 Td (• /admin redirige a /login sin sesión \(3 tests\)) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 354.79 Td (• Aprendiz no puede acceder \(4 tests\)) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 336.79 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11 Tf 36.00 309.79 Td (Tabs del admin) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 290.49 Td (Si el admin es accesible, verifica que los 8 tabs existen:) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 272.49 Td (Panel General, Usuarios, Roles, Supervisión, Dependencias, Reportes, Auditoría, Configuración. \(3 tests\)) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 254.49 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11 Tf 36.00 227.49 Td (Navegación y responsive) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 208.19 Td (Login, navegación directa, logout, viewports móvil/tablet/desktop. \(7 tests\)) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 190.19 Td () Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 169.76 172.19 Td (??????????????????????????????????????????????) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 154.19 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 14 Tf 36.00 122.19 Td (6. Funciones auxiliares \(helpers.js\)) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 99.99 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11 Tf 36.00 72.99 Td (Autenticación) Tj ET
+0.612 0.639 0.682 rg
+BT /F1 7 Tf 36.00 30.00 Td (Sistema de Gestión de Citas SENA — Testing E2E — Julio 2026) Tj ET
+BT /F1 7 Tf 549.55 30.00 Td (6/9) Tj ET
+endstream
+endobj
+
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Contents 18 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+
+18 0 obj
+<< /Length 9510 >>
+stream
+0.976 0.980 0.988 rg
+36.00 781.89 523.28 15.00 re f
+0.75 w 0.820 0.835 0.859 RG
+36.00 781.89 m 559.28 781.89 l S
+0.216 0.255 0.318 rg
+q 36.00 781.89 62.79 15.00 re W n
+BT /F2 8 Tf 39.00 785.89 Td (Función) Tj ET
+Q
+q 98.79 781.89 167.45 15.00 re W n
+BT /F2 8 Tf 101.79 785.89 Td (Qué hace) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 747.64 m 559.28 747.64 l S
+0.216 0.255 0.318 rg
+q 36.00 747.64 62.79 34.25 re W n
+BT /F1 7.5 Tf 39.00 772.89 Td (login\(page,) Tj ET
+Q
+q 36.00 747.64 62.79 34.25 re W n
+BT /F1 7.5 Tf 39.00 763.14 Td (email,) Tj ET
+Q
+q 36.00 747.64 62.79 34.25 re W n
+BT /F1 7.5 Tf 39.00 753.39 Td (password\)) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 747.64 167.45 34.25 re W n
+BT /F1 7.5 Tf 101.79 772.89 Td (Navega a /login, llena credenciales, espera) Tj ET
+Q
+q 98.79 747.64 167.45 34.25 re W n
+BT /F1 7.5 Tf 101.79 763.14 Td (redirección) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 735.64 m 559.28 735.64 l S
+0.216 0.255 0.318 rg
+q 36.00 735.64 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 738.64 Td (logout\(page\)) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 735.64 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 738.64 Td (Abre sidebar, clic en cerrar sesión) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 711.14 m 559.28 711.14 l S
+0.216 0.255 0.318 rg
+q 36.00 711.14 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 726.64 Td (expectAuthenti) Tj ET
+Q
+q 36.00 711.14 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 716.89 Td (cated\(page\)) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 711.14 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 714.14 Td (Verifica URL contiene /dashboard, /admin, etc.) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 686.64 m 559.28 686.64 l S
+0.216 0.255 0.318 rg
+q 36.00 686.64 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 702.14 Td (expectNotAuthe) Tj ET
+Q
+q 36.00 686.64 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 692.39 Td (nticated\(page\)) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 686.64 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 689.64 Td (Verifica URL contiene /login) Tj ET
+Q
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 670.64 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11 Tf 36.00 643.64 Td (Navegación y validación) Tj ET
+0.976 0.980 0.988 rg
+36.00 619.34 523.28 15.00 re f
+0.75 w 0.820 0.835 0.859 RG
+36.00 619.34 m 559.28 619.34 l S
+0.216 0.255 0.318 rg
+q 36.00 619.34 62.79 15.00 re W n
+BT /F2 8 Tf 39.00 623.34 Td (Función) Tj ET
+Q
+q 98.79 619.34 167.45 15.00 re W n
+BT /F2 8 Tf 101.79 623.34 Td (Qué hace) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 594.84 m 559.28 594.84 l S
+0.216 0.255 0.318 rg
+q 36.00 594.84 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 610.34 Td (navigateTo\(pag) Tj ET
+Q
+q 36.00 594.84 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 600.59 Td (e, route\)) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 594.84 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 597.84 Td (Navega y espera networkidle) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 570.34 m 559.28 570.34 l S
+0.216 0.255 0.318 rg
+q 36.00 570.34 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 585.84 Td (expectPageNotE) Tj ET
+Q
+q 36.00 570.34 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 576.09 Td (mpty\(page\)) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 570.34 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 573.34 Td (Verifica que body tiene contenido) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 545.84 m 559.28 545.84 l S
+0.216 0.255 0.318 rg
+q 36.00 545.84 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 561.34 Td (expectNoJSErr) Tj ET
+Q
+q 36.00 545.84 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 551.59 Td (ors\(page\)) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 545.84 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 548.84 Td (Sin errores JS en consola) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 521.34 m 559.28 521.34 l S
+0.216 0.255 0.318 rg
+q 36.00 521.34 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 536.84 Td (expectFieldVis) Tj ET
+Q
+q 36.00 521.34 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 527.09 Td (ible\(page, sel\)) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 521.34 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 524.34 Td (Campo visible y habilitado) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 487.09 m 559.28 487.09 l S
+0.216 0.255 0.318 rg
+q 36.00 487.09 62.79 34.25 re W n
+BT /F1 7.5 Tf 39.00 512.34 Td (expectButtonVi) Tj ET
+Q
+q 36.00 487.09 62.79 34.25 re W n
+BT /F1 7.5 Tf 39.00 502.59 Td (sible\(page,) Tj ET
+Q
+q 36.00 487.09 62.79 34.25 re W n
+BT /F1 7.5 Tf 39.00 492.84 Td (text\)) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 487.09 167.45 34.25 re W n
+BT /F1 7.5 Tf 101.79 490.09 Td (Botón visible con texto) Tj ET
+Q
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 471.09 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11 Tf 36.00 444.09 Td (Responsive) Tj ET
+0.976 0.980 0.988 rg
+36.00 419.79 523.28 15.00 re f
+0.75 w 0.820 0.835 0.859 RG
+36.00 419.79 m 559.28 419.79 l S
+0.216 0.255 0.318 rg
+q 36.00 419.79 62.79 15.00 re W n
+BT /F2 8 Tf 39.00 423.79 Td (Función) Tj ET
+Q
+q 98.79 419.79 167.45 15.00 re W n
+BT /F2 8 Tf 101.79 423.79 Td (Viewport) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 395.29 m 559.28 395.29 l S
+0.216 0.255 0.318 rg
+q 36.00 395.29 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 410.79 Td (setMobileViewp) Tj ET
+Q
+q 36.00 395.29 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 401.04 Td (ort\(page\)) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 395.29 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 398.29 Td (375×667) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 370.79 m 559.28 370.79 l S
+0.216 0.255 0.318 rg
+q 36.00 370.79 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 386.29 Td (setTabletViewp) Tj ET
+Q
+q 36.00 370.79 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 376.54 Td (ort\(page\)) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 370.79 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 373.79 Td (768×1024) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 346.29 m 559.28 346.29 l S
+0.216 0.255 0.318 rg
+q 36.00 346.29 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 361.79 Td (setDesktopView) Tj ET
+Q
+q 36.00 346.29 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 352.04 Td (port\(page\)) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 346.29 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 349.29 Td (1280×720) Tj ET
+Q
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 330.29 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11 Tf 36.00 303.29 Td (Usuarios de prueba) Tj ET
+0.976 0.980 0.988 rg
+36.00 278.99 523.28 15.00 re f
+0.75 w 0.820 0.835 0.859 RG
+36.00 278.99 m 559.28 278.99 l S
+0.216 0.255 0.318 rg
+q 36.00 278.99 62.79 15.00 re W n
+BT /F2 8 Tf 39.00 282.99 Td (Rol) Tj ET
+Q
+q 98.79 278.99 167.45 15.00 re W n
+BT /F2 8 Tf 101.79 282.99 Td (Email) Tj ET
+Q
+q 266.24 278.99 94.19 15.00 re W n
+BT /F2 8 Tf 269.24 282.99 Td (URL esperada) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 266.99 m 559.28 266.99 l S
+0.216 0.255 0.318 rg
+q 36.00 266.99 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 269.99 Td (APRENDIZ) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 266.99 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 269.99 Td (mercadofranklin052@gmail.com) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 266.99 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 269.99 Td (/dashboard) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 254.99 m 559.28 254.99 l S
+0.216 0.255 0.318 rg
+q 36.00 254.99 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 257.99 Td (PSICOLOGIA) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 254.99 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 257.99 Td (login@psicologia.sena.edu.co) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 254.99 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 257.99 Td (/psychology) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 242.99 m 559.28 242.99 l S
+0.216 0.255 0.318 rg
+q 36.00 242.99 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 245.99 Td (ENFERMERIA) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 242.99 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 245.99 Td (login@enfermeria.sena.edu.co) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 242.99 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 245.99 Td (/nursing) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 218.49 m 559.28 218.49 l S
+0.216 0.255 0.318 rg
+q 36.00 218.49 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 233.99 Td (TRABAJO_SOC) Tj ET
+Q
+q 36.00 218.49 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 224.24 Td (IAL) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 218.49 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 221.49 Td (login@trabajo_social.sena.edu.co) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 218.49 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 221.49 Td (/social-work) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 193.99 m 559.28 193.99 l S
+0.216 0.255 0.318 rg
+q 36.00 193.99 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 209.49 Td (COORDINACIO) Tj ET
+Q
+q 36.00 193.99 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 199.74 Td (N) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 193.99 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 196.99 Td (login@coordinacion.sena.edu.co) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 193.99 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 196.99 Td (/coordination) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 181.99 m 559.28 181.99 l S
+0.216 0.255 0.318 rg
+q 36.00 181.99 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 184.99 Td (SUPERADMIN) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 181.99 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 184.99 Td (login@admin.sena.edu.co) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 181.99 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 184.99 Td (/admin) Tj ET
+Q
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 165.99 Td () Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 169.76 147.99 Td (??????????????????????????????????????????????) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 129.99 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 14 Tf 36.00 97.99 Td (7. Qué está cubierto y qué pendiente) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 75.79 Td () Tj ET
+0.612 0.639 0.682 rg
+BT /F1 7 Tf 36.00 30.00 Td (Sistema de Gestión de Citas SENA — Testing E2E — Julio 2026) Tj ET
+BT /F1 7 Tf 549.55 30.00 Td (7/9) Tj ET
+endstream
+endobj
+
+19 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Contents 20 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+
+20 0 obj
+<< /Length 6654 >>
+stream
+0.145 0.388 0.922 rg
+BT /F2 11 Tf 36.00 777.89 Td (Cubierto) Tj ET
+0.976 0.980 0.988 rg
+36.00 753.59 523.28 15.00 re f
+0.75 w 0.820 0.835 0.859 RG
+36.00 753.59 m 559.28 753.59 l S
+0.216 0.255 0.318 rg
+q 36.00 753.59 62.79 15.00 re W n
+BT /F2 8 Tf 39.00 757.59 Td (Categoría) Tj ET
+Q
+q 98.79 753.59 167.45 15.00 re W n
+BT /F2 8 Tf 101.79 757.59 Td (Tests) Tj ET
+Q
+q 266.24 753.59 94.19 15.00 re W n
+BT /F2 8 Tf 269.24 757.59 Td (Estado) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 729.09 m 559.28 729.09 l S
+0.216 0.255 0.318 rg
+q 36.00 729.09 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 744.59 Td (Páginas) Tj ET
+Q
+q 36.00 729.09 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 734.84 Td (públicas) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 729.09 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 732.09 Td (25) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 729.09 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 732.09 Td (Completo) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 717.09 m 559.28 717.09 l S
+0.216 0.255 0.318 rg
+q 36.00 717.09 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 720.09 Td (Autenticación) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 717.09 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 720.09 Td (19) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 717.09 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 720.09 Td (Completo) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 692.59 m 559.28 692.59 l S
+0.216 0.255 0.318 rg
+q 36.00 692.59 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 708.09 Td (Dashboard) Tj ET
+Q
+q 36.00 692.59 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 698.34 Td (aprendiz) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 692.59 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 695.59 Td (24) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 692.59 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 695.59 Td (Completo) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 668.09 m 559.28 668.09 l S
+0.216 0.255 0.318 rg
+q 36.00 668.09 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 683.59 Td (Navegación y) Tj ET
+Q
+q 36.00 668.09 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 673.84 Td (accesibilidad) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 668.09 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 671.09 Td (16) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 668.09 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 671.09 Td (Completo) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 643.59 m 559.28 643.59 l S
+0.216 0.255 0.318 rg
+q 36.00 643.59 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 659.09 Td (Dashboards) Tj ET
+Q
+q 36.00 643.59 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 649.34 Td (profesionales) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 643.59 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 646.59 Td (15) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 643.59 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 646.59 Td (Completo) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 619.09 m 559.28 619.09 l S
+0.216 0.255 0.318 rg
+q 36.00 619.09 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 634.59 Td (Dashboard) Tj ET
+Q
+q 36.00 619.09 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 624.84 Td (coordinación) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 619.09 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 622.09 Td (15) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 619.09 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 622.09 Td (Completo) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 607.09 m 559.28 607.09 l S
+0.216 0.255 0.318 rg
+q 36.00 607.09 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 610.09 Td (Dashboard admin) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 607.09 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 610.09 Td (17) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 607.09 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 610.09 Td (Completo) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 595.09 m 559.28 595.09 l S
+0.216 0.255 0.318 rg
+q 36.00 595.09 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 598.09 Td (TOTAL) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 595.09 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 598.09 Td (131) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 595.09 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 598.09 Td (Completo) Tj ET
+Q
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 579.09 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11 Tf 36.00 552.09 Td (Pendiente \(próximas iteraciones\)) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 532.79 Td (• CRUD completo de citas \(crear ? confirmar ? completar\)) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 514.79 Td (• Generación de reportes \(filtros, CSV, PDF\)) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 496.79 Td (• Búsqueda y filtros del SearchSidebar) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 478.79 Td (• Gestión de dependencias \(crear, editar, eliminar\)) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 460.79 Td (• Sistema de auditoría \(logs, filtros\)) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 442.79 Td (• Tests de performance y carga) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 424.79 Td () Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 169.76 406.79 Td (??????????????????????????????????????????????) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 388.79 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 14 Tf 36.00 356.79 Td (8. Buenas Prácticas) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 334.59 Td () Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 316.59 Td (1. No usar waitForTimeout innecesariamente — preferir waitForLoadState o waitForURL) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 298.59 Td (2. Filtrar errores conocidos — ResizeObserver y Non-Error promise rejection) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 280.59 Td (3. Usar helpers — reutilizar funciones de helpers.js) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 262.59 Td (4. Tests independientes — cada test debe funcionar solo) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 244.59 Td (5. beforeEach para auth — cuando todos los tests requieren login) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 226.59 Td (6. Selectores robustos — preferir #id, role, aria-label sobre CSS frágil) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 208.59 Td (7. Descripciones en español — mantener consistencia) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 190.59 Td (8. test.describe para agrupar — organizar por funcionalidad) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 172.59 Td (9. Verificar estado — no asumir, siempre assert) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 154.59 Td (10. Un test = una asertación principal — mantener foco) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 136.59 Td () Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 169.76 118.59 Td (??????????????????????????????????????????????) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 100.59 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 14 Tf 36.00 68.59 Td (9. Reportes de resultados) Tj ET
+0.612 0.639 0.682 rg
+BT /F1 7 Tf 36.00 30.00 Td (Sistema de Gestión de Citas SENA — Testing E2E — Julio 2026) Tj ET
+BT /F1 7 Tf 549.55 30.00 Td (8/9) Tj ET
+endstream
+endobj
+
+21 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Contents 22 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+
+22 0 obj
+<< /Length 3833 >>
+stream
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 786.89 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11 Tf 36.00 759.89 Td (Formatos de salida) Tj ET
+0.976 0.980 0.988 rg
+36.00 735.59 523.28 15.00 re f
+0.75 w 0.820 0.835 0.859 RG
+36.00 735.59 m 559.28 735.59 l S
+0.216 0.255 0.318 rg
+q 36.00 735.59 62.79 15.00 re W n
+BT /F2 8 Tf 39.00 739.59 Td (Formato) Tj ET
+Q
+q 98.79 735.59 167.45 15.00 re W n
+BT /F2 8 Tf 101.79 739.59 Td (Ubicación) Tj ET
+Q
+q 266.24 735.59 94.19 15.00 re W n
+BT /F2 8 Tf 269.24 739.59 Td (Uso) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 711.09 m 559.28 711.09 l S
+0.216 0.255 0.318 rg
+q 36.00 711.09 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 714.09 Td (HTML) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 711.09 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 714.09 Td (playwright-report/) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 711.09 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 726.59 Td (Reporte visual) Tj ET
+Q
+q 266.24 711.09 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 716.84 Td (interactivo) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 699.09 m 559.28 699.09 l S
+0.216 0.255 0.318 rg
+q 36.00 699.09 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 702.09 Td (JSON) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 699.09 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 702.09 Td (test-results/results.json) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 699.09 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 702.09 Td (Datos para CI/CD) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 674.59 m 559.28 674.59 l S
+0.216 0.255 0.318 rg
+q 36.00 674.59 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 677.59 Td (Consola) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 674.59 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 677.59 Td (Terminal) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 674.59 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 690.09 Td (Resumen durante) Tj ET
+Q
+q 266.24 674.59 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 680.34 Td (ejecución) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 662.59 m 559.28 662.59 l S
+0.216 0.255 0.318 rg
+q 36.00 662.59 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 665.59 Td (Screenshots) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 662.59 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 665.59 Td (test-results/) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 662.59 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 665.59 Td (Capturas al fallar) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 650.59 m 559.28 650.59 l S
+0.216 0.255 0.318 rg
+q 36.00 650.59 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 653.59 Td (Videos) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 650.59 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 653.59 Td (test-results/) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 650.59 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 653.59 Td (Grabación al fallar) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 638.59 m 559.28 638.59 l S
+0.216 0.255 0.318 rg
+q 36.00 638.59 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 641.59 Td (Traces) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 638.59 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 641.59 Td (test-results/) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 638.59 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 641.59 Td (Timeline de ejecución) Tj ET
+Q
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 622.59 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 11 Tf 36.00 595.59 Td (Métricas de éxito) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 576.29 Td (• Todos los tests pasan en chromium) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 558.29 Td (• Sin errores de consola JS críticos) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 540.29 Td (• Sin pantallas en blanco) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 522.29 Td (• Accesibilidad básica verificada) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 504.29 Td () Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 486.29 Td (--- Fin del documento ---) Tj ET
+0.612 0.639 0.682 rg
+BT /F1 7 Tf 36.00 30.00 Td (Sistema de Gestión de Citas SENA — Testing E2E — Julio 2026) Tj ET
+BT /F1 7 Tf 549.55 30.00 Td (9/9) Tj ET
+endstream
+endobj
+
+23 0 obj
+<< /Title <FEFF0044006F00630075006D0065006E007400610063006900F3006E002000640065002000540065007300740069006E006700202014002000530069007300740065006D006100200064006500200047006500730074006900F3006E002000640065002000430069007400610073002000530045004E0041> /Producer (pdfnative) /CreationDate (D:20260708103846-05'00') >>
+endobj
+
+24 0 obj
+<< /Length 2988 >>
+stream
+/CIDInit /ProcSet findresource begin
+12 dict begin
+begincmap
+/CIDSystemInfo << /Registry (Adobe) /Ordering (UCS) /Supplement 0 >> def
+/CMapName /Adobe-Identity-UCS def
+/CMapType 2 def
+1 begincodespacerange
+<20> <FF>
+endcodespacerange
+100 beginbfchar
+<20> <0020>
+<21> <0021>
+<22> <0022>
+<23> <0023>
+<24> <0024>
+<25> <0025>
+<26> <0026>
+<27> <0027>
+<28> <0028>
+<29> <0029>
+<2A> <002A>
+<2B> <002B>
+<2C> <002C>
+<2D> <002D>
+<2E> <002E>
+<2F> <002F>
+<30> <0030>
+<31> <0031>
+<32> <0032>
+<33> <0033>
+<34> <0034>
+<35> <0035>
+<36> <0036>
+<37> <0037>
+<38> <0038>
+<39> <0039>
+<3A> <003A>
+<3B> <003B>
+<3C> <003C>
+<3D> <003D>
+<3E> <003E>
+<3F> <003F>
+<40> <0040>
+<41> <0041>
+<42> <0042>
+<43> <0043>
+<44> <0044>
+<45> <0045>
+<46> <0046>
+<47> <0047>
+<48> <0048>
+<49> <0049>
+<4A> <004A>
+<4B> <004B>
+<4C> <004C>
+<4D> <004D>
+<4E> <004E>
+<4F> <004F>
+<50> <0050>
+<51> <0051>
+<52> <0052>
+<53> <0053>
+<54> <0054>
+<55> <0055>
+<56> <0056>
+<57> <0057>
+<58> <0058>
+<59> <0059>
+<5A> <005A>
+<5B> <005B>
+<5C> <005C>
+<5D> <005D>
+<5E> <005E>
+<5F> <005F>
+<60> <0060>
+<61> <0061>
+<62> <0062>
+<63> <0063>
+<64> <0064>
+<65> <0065>
+<66> <0066>
+<67> <0067>
+<68> <0068>
+<69> <0069>
+<6A> <006A>
+<6B> <006B>
+<6C> <006C>
+<6D> <006D>
+<6E> <006E>
+<6F> <006F>
+<70> <0070>
+<71> <0071>
+<72> <0072>
+<73> <0073>
+<74> <0074>
+<75> <0075>
+<76> <0076>
+<77> <0077>
+<78> <0078>
+<79> <0079>
+<7A> <007A>
+<7B> <007B>
+<7C> <007C>
+<7D> <007D>
+<7E> <007E>
+<80> <20AC>
+<82> <201A>
+<83> <0192>
+<84> <201E>
+<85> <2026>
+endbfchar
+100 beginbfchar
+<86> <2020>
+<87> <2021>
+<88> <02C6>
+<89> <2030>
+<8A> <0160>
+<8B> <2039>
+<8C> <0152>
+<8E> <017D>
+<91> <2018>
+<92> <2019>
+<93> <201C>
+<94> <201D>
+<95> <2022>
+<96> <2013>
+<97> <2014>
+<98> <02DC>
+<99> <2122>
+<9A> <0161>
+<9B> <203A>
+<9C> <0153>
+<9E> <017E>
+<9F> <0178>
+<A0> <00A0>
+<A1> <00A1>
+<A2> <00A2>
+<A3> <00A3>
+<A4> <00A4>
+<A5> <00A5>
+<A6> <00A6>
+<A7> <00A7>
+<A8> <00A8>
+<A9> <00A9>
+<AA> <00AA>
+<AB> <00AB>
+<AC> <00AC>
+<AD> <00AD>
+<AE> <00AE>
+<AF> <00AF>
+<B0> <00B0>
+<B1> <00B1>
+<B2> <00B2>
+<B3> <00B3>
+<B4> <00B4>
+<B5> <00B5>
+<B6> <00B6>
+<B7> <00B7>
+<B8> <00B8>
+<B9> <00B9>
+<BA> <00BA>
+<BB> <00BB>
+<BC> <00BC>
+<BD> <00BD>
+<BE> <00BE>
+<BF> <00BF>
+<C0> <00C0>
+<C1> <00C1>
+<C2> <00C2>
+<C3> <00C3>
+<C4> <00C4>
+<C5> <00C5>
+<C6> <00C6>
+<C7> <00C7>
+<C8> <00C8>
+<C9> <00C9>
+<CA> <00CA>
+<CB> <00CB>
+<CC> <00CC>
+<CD> <00CD>
+<CE> <00CE>
+<CF> <00CF>
+<D0> <00D0>
+<D1> <00D1>
+<D2> <00D2>
+<D3> <00D3>
+<D4> <00D4>
+<D5> <00D5>
+<D6> <00D6>
+<D7> <00D7>
+<D8> <00D8>
+<D9> <00D9>
+<DA> <00DA>
+<DB> <00DB>
+<DC> <00DC>
+<DD> <00DD>
+<DE> <00DE>
+<DF> <00DF>
+<E0> <00E0>
+<E1> <00E1>
+<E2> <00E2>
+<E3> <00E3>
+<E4> <00E4>
+<E5> <00E5>
+<E6> <00E6>
+<E7> <00E7>
+<E8> <00E8>
+<E9> <00E9>
+<EA> <00EA>
+<EB> <00EB>
+<EC> <00EC>
+<ED> <00ED>
+endbfchar
+18 beginbfchar
+<EE> <00EE>
+<EF> <00EF>
+<F0> <00F0>
+<F1> <00F1>
+<F2> <00F2>
+<F3> <00F3>
+<F4> <00F4>
+<F5> <00F5>
+<F6> <00F6>
+<F7> <00F7>
+<F8> <00F8>
+<F9> <00F9>
+<FA> <00FA>
+<FB> <00FB>
+<FC> <00FC>
+<FD> <00FD>
+<FE> <00FE>
+<FF> <00FF>
+endbfchar
+endcmap
+CMapName currentdict /CMap defineresource pop
+end
+end
+endstream
+endobj
+
+xref
+0 25
+0000000000 65535 f 
+0000000016 00000 n 
+0000000066 00000 n 
+0000000178 00000 n 
+0000000294 00000 n 
+0000000415 00000 n 
+0000000558 00000 n 
+0000008044 00000 n 
+0000008187 00000 n 
+0000016120 00000 n 
+0000016264 00000 n 
+0000028654 00000 n 
+0000028799 00000 n 
+0000034043 00000 n 
+0000034188 00000 n 
+0000037559 00000 n 
+0000037704 00000 n 
+0000040971 00000 n 
+0000041116 00000 n 
+0000050680 00000 n 
+0000050825 00000 n 
+0000057533 00000 n 
+0000057678 00000 n 
+0000061565 00000 n 
+0000061900 00000 n 
+trailer
+<< /Size 25 /Root 1 0 R /Info 23 0 R /ID [<6AEAE643311D19899183DF2401CFBBDD> <6AEAE643311D19899183DF2401CFBBDD>] >>
+startxref
+64942
+%%EOF

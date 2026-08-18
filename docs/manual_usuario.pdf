@@ -1,0 +1,518 @@
+%PDF-1.4
+%âãÏÓ
+
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding /ToUnicode 10 0 R >>
+endobj
+
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /ToUnicode 10 0 R >>
+endobj
+
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Contents 6 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+
+6 0 obj
+<< /Length 6759 >>
+stream
+0.145 0.388 0.922 rg
+BT /F2 16 Tf 36.00 780.89 Td (Manual de Usuario — Sistema de Gestión de Citas SENA) Tj ET
+0.75 w 0.145 0.388 0.922 RG
+36.00 774.89 m 559.28 774.89 l S
+0.145 0.388 0.922 rg
+BT /F2 18 Tf 36.00 730.89 Td (Manual de Usuario) Tj ET
+0.145 0.388 0.922 rg
+BT /F2 14 Tf 36.00 691.49 Td (Sistema de Gestión de Citas SENA) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 239.15 669.29 Td (Versión 1.0 | Julio 2026) Tj ET
+0.145 0.388 0.922 rg
+BT /F2 18 Tf 36.00 629.29 Td (1. Información General) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 603.89 Td (El Sistema de Gestión de Citas es una aplicación web diseñada para administrar citas de bienestar del SENA.) Tj ET
+BT /F1 10 Tf 36.00 589.89 Td (Permite a aprendices agendar citas con profesionales de psicología, enfermería y trabajo social.) Tj ET
+0.145 0.388 0.922 rg
+BT /F2 14 Tf 36.00 557.89 Td (Roles del Sistema) Tj ET
+0.976 0.980 0.988 rg
+36.00 530.69 523.28 15.00 re f
+0.75 w 0.820 0.835 0.859 RG
+36.00 530.69 m 559.28 530.69 l S
+0.216 0.255 0.318 rg
+q 36.00 530.69 62.79 15.00 re W n
+BT /F2 8 Tf 39.00 534.69 Td (Rol) Tj ET
+Q
+q 98.79 530.69 167.45 15.00 re W n
+BT /F2 8 Tf 101.79 534.69 Td (Función) Tj ET
+Q
+q 266.24 530.69 94.19 15.00 re W n
+BT /F2 8 Tf 269.24 534.69 Td (Panel) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 518.69 m 559.28 518.69 l S
+0.216 0.255 0.318 rg
+q 36.00 518.69 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 521.69 Td (Aprendiz) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 518.69 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 521.69 Td (Agenda y gestiona sus propias citas) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 518.69 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 521.69 Td (Dashboard personal) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 506.69 m 559.28 506.69 l S
+0.216 0.255 0.318 rg
+q 36.00 506.69 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 509.69 Td (Psicología) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 506.69 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 509.69 Td (Atiende citas de su dependencia) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 506.69 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 509.69 Td (Panel de dependencia) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 494.69 m 559.28 494.69 l S
+0.216 0.255 0.318 rg
+q 36.00 494.69 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 497.69 Td (Enfermería) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 494.69 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 497.69 Td (Atiende citas de su dependencia) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 494.69 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 497.69 Td (Panel de dependencia) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 482.69 m 559.28 482.69 l S
+0.216 0.255 0.318 rg
+q 36.00 482.69 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 485.69 Td (Trabajo Social) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 482.69 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 485.69 Td (Atiende citas de su dependencia) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 482.69 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 485.69 Td (Panel de dependencia) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 470.69 m 559.28 470.69 l S
+0.216 0.255 0.318 rg
+q 36.00 470.69 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 473.69 Td (Coordinación) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 470.69 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 473.69 Td (Supervisa todas las dependencias) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 470.69 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 473.69 Td (Panel de coordinación) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 458.69 m 559.28 458.69 l S
+0.216 0.255 0.318 rg
+q 36.00 458.69 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 461.69 Td (Superadmin) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 458.69 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 461.69 Td (Gestión completa del sistema) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 458.69 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 461.69 Td (Panel de administración) Tj ET
+Q
+0.145 0.388 0.922 rg
+BT /F2 18 Tf 36.00 420.69 Td (2. Acceso al Sistema) Tj ET
+0.145 0.388 0.922 rg
+BT /F2 14 Tf 36.00 381.29 Td (2.1 Inicio de Sesión) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 359.09 Td (1. Abra el navegador y acceda a la URL del sistema 2. Verá la pantalla de login 3. Ingrese su correo) Tj ET
+BT /F1 10 Tf 36.00 345.09 Td (electrónico y contraseña 4. Haga clic en "Entrar" 5. Será redirigido al panel de su rol) Tj ET
+0.145 0.388 0.922 rg
+BT /F2 14 Tf 36.00 313.09 Td (2.2 Registro) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 290.89 Td (1. Haga clic en "Regístrate aquí" 2. Complete: Nombre, Documento, Rol, Dependencia, Email, Contraseña 3. Haga) Tj ET
+BT /F1 10 Tf 36.00 276.89 Td (clic en "Crear cuenta") Tj ET
+0.145 0.388 0.922 rg
+BT /F2 18 Tf 36.00 236.89 Td (3. Panel del Aprendiz) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 211.49 Td (El dashboard "Mis Citas de Bienestar" muestra: Próxima Cita, Resumen, Consejo del día, Acciones rápidas e) Tj ET
+BT /F1 10 Tf 36.00 197.49 Td (Historial.) Tj ET
+0.145 0.388 0.922 rg
+BT /F2 14 Tf 36.00 165.49 Td (Estados de una Cita) Tj ET
+0.976 0.980 0.988 rg
+36.00 138.29 523.28 15.00 re f
+0.75 w 0.820 0.835 0.859 RG
+36.00 138.29 m 559.28 138.29 l S
+0.216 0.255 0.318 rg
+q 36.00 138.29 62.79 15.00 re W n
+BT /F2 8 Tf 39.00 142.29 Td (Estado) Tj ET
+Q
+q 98.79 138.29 167.45 15.00 re W n
+BT /F2 8 Tf 101.79 142.29 Td (Descripción) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 126.29 m 559.28 126.29 l S
+0.216 0.255 0.318 rg
+q 36.00 126.29 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 129.29 Td (Pendiente) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 126.29 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 129.29 Td (Cita agendada, esperando confirmación) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 114.29 m 559.28 114.29 l S
+0.216 0.255 0.318 rg
+q 36.00 114.29 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 117.29 Td (Confirmada) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 114.29 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 117.29 Td (El profesional ha aceptado) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 102.29 m 559.28 102.29 l S
+0.216 0.255 0.318 rg
+q 36.00 102.29 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 105.29 Td (Completada) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 102.29 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 105.29 Td (La cita se realizó exitosamente) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 90.29 m 559.28 90.29 l S
+0.216 0.255 0.318 rg
+q 36.00 90.29 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 93.29 Td (Cancelada) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 90.29 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 93.29 Td (La cita fue cancelada) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 78.29 m 559.28 78.29 l S
+0.216 0.255 0.318 rg
+q 36.00 78.29 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 81.29 Td (No asistió) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 78.29 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 81.29 Td (El aprendiz no se presentó) Tj ET
+Q
+0.612 0.639 0.682 rg
+BT /F1 7 Tf 36.00 30.00 Td (Manual de Usuario — Sistema de Gestión de Citas SENA v1.0) Tj ET
+BT /F1 7 Tf 549.55 30.00 Td (1/2) Tj ET
+endstream
+endobj
+
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Contents 8 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+
+8 0 obj
+<< /Length 939 >>
+stream
+0.145 0.388 0.922 rg
+BT /F2 18 Tf 36.00 764.89 Td (4. Panel de Profesional) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 739.49 Td (Los profesionales pueden: Ver citas, Confirmar, Completar, Cancelar y Marcar no asistió.) Tj ET
+0.145 0.388 0.922 rg
+BT /F2 18 Tf 36.00 699.49 Td (5. Panel de Coordinación) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 674.09 Td (Muestra KPIs: Total Citas, Tasa de Cumplimiento, Tiempo Promedio y No Asistencias.) Tj ET
+0.145 0.388 0.922 rg
+BT /F2 18 Tf 36.00 634.09 Td (6. Panel de Administración) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 608.69 Td (Accesible para Superadmin. Contiene: Panel General, Gestión de Usuarios, Roles, Supervisión de Citas,) Tj ET
+BT /F1 10 Tf 36.00 594.69 Td (Dependencias, Reportes, Auditoría y Configuración.) Tj ET
+0.612 0.639 0.682 rg
+BT /F1 7 Tf 36.00 30.00 Td (Manual de Usuario — Sistema de Gestión de Citas SENA v1.0) Tj ET
+BT /F1 7 Tf 549.55 30.00 Td (2/2) Tj ET
+endstream
+endobj
+
+9 0 obj
+<< /Title <FEFF004D0061006E00750061006C0020006400650020005500730075006100720069006F00202014002000530069007300740065006D006100200064006500200047006500730074006900F3006E002000640065002000430069007400610073002000530045004E0041> /Producer (pdfnative) /CreationDate (D:20260811184307-05'00') >>
+endobj
+
+10 0 obj
+<< /Length 2988 >>
+stream
+/CIDInit /ProcSet findresource begin
+12 dict begin
+begincmap
+/CIDSystemInfo << /Registry (Adobe) /Ordering (UCS) /Supplement 0 >> def
+/CMapName /Adobe-Identity-UCS def
+/CMapType 2 def
+1 begincodespacerange
+<20> <FF>
+endcodespacerange
+100 beginbfchar
+<20> <0020>
+<21> <0021>
+<22> <0022>
+<23> <0023>
+<24> <0024>
+<25> <0025>
+<26> <0026>
+<27> <0027>
+<28> <0028>
+<29> <0029>
+<2A> <002A>
+<2B> <002B>
+<2C> <002C>
+<2D> <002D>
+<2E> <002E>
+<2F> <002F>
+<30> <0030>
+<31> <0031>
+<32> <0032>
+<33> <0033>
+<34> <0034>
+<35> <0035>
+<36> <0036>
+<37> <0037>
+<38> <0038>
+<39> <0039>
+<3A> <003A>
+<3B> <003B>
+<3C> <003C>
+<3D> <003D>
+<3E> <003E>
+<3F> <003F>
+<40> <0040>
+<41> <0041>
+<42> <0042>
+<43> <0043>
+<44> <0044>
+<45> <0045>
+<46> <0046>
+<47> <0047>
+<48> <0048>
+<49> <0049>
+<4A> <004A>
+<4B> <004B>
+<4C> <004C>
+<4D> <004D>
+<4E> <004E>
+<4F> <004F>
+<50> <0050>
+<51> <0051>
+<52> <0052>
+<53> <0053>
+<54> <0054>
+<55> <0055>
+<56> <0056>
+<57> <0057>
+<58> <0058>
+<59> <0059>
+<5A> <005A>
+<5B> <005B>
+<5C> <005C>
+<5D> <005D>
+<5E> <005E>
+<5F> <005F>
+<60> <0060>
+<61> <0061>
+<62> <0062>
+<63> <0063>
+<64> <0064>
+<65> <0065>
+<66> <0066>
+<67> <0067>
+<68> <0068>
+<69> <0069>
+<6A> <006A>
+<6B> <006B>
+<6C> <006C>
+<6D> <006D>
+<6E> <006E>
+<6F> <006F>
+<70> <0070>
+<71> <0071>
+<72> <0072>
+<73> <0073>
+<74> <0074>
+<75> <0075>
+<76> <0076>
+<77> <0077>
+<78> <0078>
+<79> <0079>
+<7A> <007A>
+<7B> <007B>
+<7C> <007C>
+<7D> <007D>
+<7E> <007E>
+<80> <20AC>
+<82> <201A>
+<83> <0192>
+<84> <201E>
+<85> <2026>
+endbfchar
+100 beginbfchar
+<86> <2020>
+<87> <2021>
+<88> <02C6>
+<89> <2030>
+<8A> <0160>
+<8B> <2039>
+<8C> <0152>
+<8E> <017D>
+<91> <2018>
+<92> <2019>
+<93> <201C>
+<94> <201D>
+<95> <2022>
+<96> <2013>
+<97> <2014>
+<98> <02DC>
+<99> <2122>
+<9A> <0161>
+<9B> <203A>
+<9C> <0153>
+<9E> <017E>
+<9F> <0178>
+<A0> <00A0>
+<A1> <00A1>
+<A2> <00A2>
+<A3> <00A3>
+<A4> <00A4>
+<A5> <00A5>
+<A6> <00A6>
+<A7> <00A7>
+<A8> <00A8>
+<A9> <00A9>
+<AA> <00AA>
+<AB> <00AB>
+<AC> <00AC>
+<AD> <00AD>
+<AE> <00AE>
+<AF> <00AF>
+<B0> <00B0>
+<B1> <00B1>
+<B2> <00B2>
+<B3> <00B3>
+<B4> <00B4>
+<B5> <00B5>
+<B6> <00B6>
+<B7> <00B7>
+<B8> <00B8>
+<B9> <00B9>
+<BA> <00BA>
+<BB> <00BB>
+<BC> <00BC>
+<BD> <00BD>
+<BE> <00BE>
+<BF> <00BF>
+<C0> <00C0>
+<C1> <00C1>
+<C2> <00C2>
+<C3> <00C3>
+<C4> <00C4>
+<C5> <00C5>
+<C6> <00C6>
+<C7> <00C7>
+<C8> <00C8>
+<C9> <00C9>
+<CA> <00CA>
+<CB> <00CB>
+<CC> <00CC>
+<CD> <00CD>
+<CE> <00CE>
+<CF> <00CF>
+<D0> <00D0>
+<D1> <00D1>
+<D2> <00D2>
+<D3> <00D3>
+<D4> <00D4>
+<D5> <00D5>
+<D6> <00D6>
+<D7> <00D7>
+<D8> <00D8>
+<D9> <00D9>
+<DA> <00DA>
+<DB> <00DB>
+<DC> <00DC>
+<DD> <00DD>
+<DE> <00DE>
+<DF> <00DF>
+<E0> <00E0>
+<E1> <00E1>
+<E2> <00E2>
+<E3> <00E3>
+<E4> <00E4>
+<E5> <00E5>
+<E6> <00E6>
+<E7> <00E7>
+<E8> <00E8>
+<E9> <00E9>
+<EA> <00EA>
+<EB> <00EB>
+<EC> <00EC>
+<ED> <00ED>
+endbfchar
+18 beginbfchar
+<EE> <00EE>
+<EF> <00EF>
+<F0> <00F0>
+<F1> <00F1>
+<F2> <00F2>
+<F3> <00F3>
+<F4> <00F4>
+<F5> <00F5>
+<F6> <00F6>
+<F7> <00F7>
+<F8> <00F8>
+<F9> <00F9>
+<FA> <00FA>
+<FB> <00FB>
+<FC> <00FC>
+<FD> <00FD>
+<FE> <00FE>
+<FF> <00FF>
+endbfchar
+endcmap
+CMapName currentdict /CMap defineresource pop
+end
+end
+endstream
+endobj
+
+xref
+0 11
+0000000000 65535 f 
+0000000016 00000 n 
+0000000066 00000 n 
+0000000130 00000 n 
+0000000246 00000 n 
+0000000367 00000 n 
+0000000510 00000 n 
+0000007322 00000 n 
+0000007465 00000 n 
+0000008456 00000 n 
+0000008762 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R /Info 9 0 R /ID [<5816CC0EB864A715B40BA6191378F4BB> <5816CC0EB864A715B40BA6191378F4BB>] >>
+startxref
+11804
+%%EOF

@@ -1,0 +1,989 @@
+%PDF-1.4
+%âãÏÓ
+
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R] /Count 5 >>
+endobj
+
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding /ToUnicode 16 0 R >>
+endobj
+
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /ToUnicode 16 0 R >>
+endobj
+
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Contents 6 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+
+6 0 obj
+<< /Length 4518 >>
+stream
+0.145 0.388 0.922 rg
+BT /F2 16 Tf 36.00 780.89 Td (Documentación de Testing - Sistema de Gestión de Citas SENA) Tj ET
+0.75 w 0.145 0.388 0.922 RG
+36.00 774.89 m 559.28 774.89 l S
+0.145 0.388 0.922 rg
+BT /F2 18 Tf 36.00 730.89 Td (SISTEMA DE GESTIÓN DE CITAS SENA) Tj ET
+0.145 0.388 0.922 rg
+BT /F2 14 Tf 36.00 691.49 Td (Documentación de Testing Unitario) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 235.82 669.29 Td (Fecha: 09 de Julio de 2026) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 651.29 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 18 Tf 36.00 611.29 Td (TABLA DE CONTENIDOS) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 585.89 Td (1. Visión General del Testing) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 567.89 Td (2. Arquitectura de Testing) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 549.89 Td (3. Configuración de Vitest) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 531.89 Td (4. Unit Tests Implementados) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 513.89 Td (5. Tests de Validación \(Zod\)) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 495.89 Td (6. Tests de Hooks) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 477.89 Td (7. Tests de Componentes) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 459.89 Td (8. Comandos de Ejecución) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 441.89 Td (9. Mejores Prácticas) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 423.89 Td (10. Resumen de Cobertura) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 405.89 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 18 Tf 36.00 365.89 Td (1. VISIÓN GENERAL DEL TESTING) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 340.49 Td (El sistema de testing del proyecto "Gestión de Citas SENA" está diseñado para garantizar la calidad y) Tj ET
+BT /F1 10 Tf 36.00 326.49 Td (confiabilidad del software mediante múltiples niveles de pruebas.) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 308.49 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 14 Tf 36.00 276.49 Td (Pirámide de Testing) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 254.29 Td (El proyecto implementa una pirámide de testing completa con tres niveles:) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 236.29 Td (• Unit Tests: Pruebas individuales de funciones, hooks y componentes) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 218.29 Td (• Integration Tests: Pruebas de interacción entre múltiples componentes) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 200.29 Td (• E2E Tests: Pruebas de flujo completo del usuario con Playwright) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 182.29 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 14 Tf 36.00 150.29 Td (Herramientas Utilizadas) Tj ET
+0.976 0.980 0.988 rg
+36.00 123.09 523.28 15.00 re f
+0.75 w 0.820 0.835 0.859 RG
+36.00 123.09 m 559.28 123.09 l S
+0.216 0.255 0.318 rg
+q 36.00 123.09 62.79 15.00 re W n
+BT /F2 8 Tf 39.00 127.09 Td (Nivel) Tj ET
+Q
+q 98.79 123.09 167.45 15.00 re W n
+BT /F2 8 Tf 101.79 127.09 Td (Herramienta) Tj ET
+Q
+q 266.24 123.09 94.19 15.00 re W n
+BT /F2 8 Tf 269.24 127.09 Td (Propósito) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 98.59 m 559.28 98.59 l S
+0.216 0.255 0.318 rg
+q 36.00 98.59 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 101.59 Td (Unit Tests) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 98.59 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 101.59 Td (Vitest + React Testing Library) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 98.59 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 114.09 Td (Componentes, hooks,) Tj ET
+Q
+q 266.24 98.59 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 104.34 Td (utilidades) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 86.59 m 559.28 86.59 l S
+0.216 0.255 0.318 rg
+q 36.00 86.59 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 89.59 Td (Integration) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 86.59 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 89.59 Td (Vitest + React Testing Library) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 86.59 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 89.59 Td (Flujos completos) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 62.09 m 559.28 62.09 l S
+0.216 0.255 0.318 rg
+q 36.00 62.09 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 65.09 Td (E2E) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 62.09 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 65.09 Td (Playwright) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 62.09 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 77.59 Td (Flujo completo de) Tj ET
+Q
+q 266.24 62.09 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 67.84 Td (usuario) Tj ET
+Q
+0.612 0.639 0.682 rg
+BT /F1 7 Tf 36.00 30.00 Td (Testing Unitario - Sistema de Gestión de Citas SENA | Confidencial) Tj ET
+BT /F1 7 Tf 549.55 30.00 Td (1/5) Tj ET
+endstream
+endobj
+
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Contents 8 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+
+8 0 obj
+<< /Length 7030 >>
+stream
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 786.89 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 18 Tf 36.00 746.89 Td (2. ARQUITECTURA DE TESTING) Tj ET
+0.145 0.388 0.922 rg
+BT /F2 14 Tf 36.00 707.49 Td (Estructura de Archivos) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 685.29 Td (gestion-citas/) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 667.29 Td (??? src/__tests__/     # Unit & Integration Tests) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 649.29 Td (?   ??? appointment.schema.test.js) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 631.29 Td (?   ??? useAppointments.test.js) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 613.29 Td (?   ??? ErrorBoundary.test.jsx) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 595.29 Td (??? src/test-setup.jsx  # Setup global) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 577.29 Td (??? tests/             # E2E Tests \(Playwright\)) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 559.29 Td (??? vite.config.js     # Configuración Vitest) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 541.29 Td (??? package.json) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 523.29 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 18 Tf 36.00 483.29 Td (3. CONFIGURACIÓN DE VITEST) Tj ET
+0.145 0.388 0.922 rg
+BT /F2 14 Tf 36.00 443.89 Td (Dependencias Instaladas) Tj ET
+0.976 0.980 0.988 rg
+36.00 416.69 523.28 15.00 re f
+0.75 w 0.820 0.835 0.859 RG
+36.00 416.69 m 559.28 416.69 l S
+0.216 0.255 0.318 rg
+q 36.00 416.69 62.79 15.00 re W n
+BT /F2 8 Tf 39.00 420.69 Td (Paquete) Tj ET
+Q
+q 98.79 416.69 167.45 15.00 re W n
+BT /F2 8 Tf 101.79 420.69 Td (Versión) Tj ET
+Q
+q 266.24 416.69 94.19 15.00 re W n
+BT /F2 8 Tf 269.24 420.69 Td (Propósito) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 404.69 m 559.28 404.69 l S
+0.216 0.255 0.318 rg
+q 36.00 404.69 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 407.69 Td (vitest) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 404.69 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 407.69 Td (^4.1.10) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 404.69 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 407.69 Td (Framework de testing) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 380.19 m 559.28 380.19 l S
+0.216 0.255 0.318 rg
+q 36.00 380.19 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 395.69 Td (@testing-librar) Tj ET
+Q
+q 36.00 380.19 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 385.94 Td (y/react) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 380.19 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 383.19 Td (^16.3.2) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 380.19 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 383.19 Td (Testing de componentes) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 355.69 m 559.28 355.69 l S
+0.216 0.255 0.318 rg
+q 36.00 355.69 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 371.19 Td (@testing-librar) Tj ET
+Q
+q 36.00 355.69 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 361.44 Td (y/jest-dom) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 355.69 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 358.69 Td (^6.9.1) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 355.69 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 358.69 Td (Matchers DOM) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 331.19 m 559.28 331.19 l S
+0.216 0.255 0.318 rg
+q 36.00 331.19 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 346.69 Td (@testing-librar) Tj ET
+Q
+q 36.00 331.19 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 336.94 Td (y/user-event) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 331.19 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 334.19 Td (^14.6.1) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 331.19 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 334.19 Td (Eventos de usuario) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 319.19 m 559.28 319.19 l S
+0.216 0.255 0.318 rg
+q 36.00 319.19 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 322.19 Td (jsdom) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 319.19 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 322.19 Td (^29.1.1) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 319.19 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 322.19 Td (Entorno DOM) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 294.69 m 559.28 294.69 l S
+0.216 0.255 0.318 rg
+q 36.00 294.69 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 310.19 Td (@vitest/coverag) Tj ET
+Q
+q 36.00 294.69 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 300.44 Td (e-v8) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 294.69 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 297.69 Td (^4.1.10) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 294.69 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 297.69 Td (Cobertura de código) Tj ET
+Q
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 278.69 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 18 Tf 36.00 238.69 Td (4. UNIT TESTS IMPLEMENTADOS) Tj ET
+0.145 0.388 0.922 rg
+BT /F2 14 Tf 36.00 199.29 Td (Resumen de Tests) Tj ET
+0.976 0.980 0.988 rg
+36.00 172.09 523.28 15.00 re f
+0.75 w 0.820 0.835 0.859 RG
+36.00 172.09 m 559.28 172.09 l S
+0.216 0.255 0.318 rg
+q 36.00 172.09 62.79 15.00 re W n
+BT /F2 8 Tf 39.00 176.09 Td (Archivo) Tj ET
+Q
+q 98.79 172.09 167.45 15.00 re W n
+BT /F2 8 Tf 101.79 176.09 Td (Categoría) Tj ET
+Q
+q 266.24 172.09 94.19 15.00 re W n
+BT /F2 8 Tf 269.24 176.09 Td (Tests) Tj ET
+Q
+q 360.43 172.09 104.66 15.00 re W n
+BT /F2 8 Tf 431.87 176.09 Td (Estado) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 147.59 m 559.28 147.59 l S
+0.216 0.255 0.318 rg
+q 36.00 147.59 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 163.09 Td (appointment.sch) Tj ET
+Q
+q 36.00 147.59 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 153.34 Td (ema.test.js) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 147.59 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 150.59 Td (Validación Zod) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 147.59 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 150.59 Td (24) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 360.43 147.59 104.66 24.50 re W n
+BT /F1 7.5 Tf 428.23 150.59 Td (? Passing) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 123.09 m 559.28 123.09 l S
+0.216 0.255 0.318 rg
+q 36.00 123.09 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 138.59 Td (useAppointment) Tj ET
+Q
+q 36.00 123.09 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 128.84 Td (s.test.js) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 123.09 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 126.09 Td (Hooks) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 123.09 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 126.09 Td (5) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 360.43 123.09 104.66 24.50 re W n
+BT /F1 7.5 Tf 428.23 126.09 Td (? Passing) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 98.59 m 559.28 98.59 l S
+0.216 0.255 0.318 rg
+q 36.00 98.59 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 114.09 Td (ErrorBoundary.) Tj ET
+Q
+q 36.00 98.59 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 104.34 Td (test.jsx) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 98.59 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 101.59 Td (Componentes) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 98.59 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 101.59 Td (3) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 360.43 98.59 104.66 24.50 re W n
+BT /F1 7.5 Tf 428.23 101.59 Td (? Passing) Tj ET
+Q
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 82.59 Td () Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 222.84 64.59 Td (Total de tests: 32 tests pasando) Tj ET
+0.612 0.639 0.682 rg
+BT /F1 7 Tf 36.00 30.00 Td (Testing Unitario - Sistema de Gestión de Citas SENA | Confidencial) Tj ET
+BT /F1 7 Tf 549.55 30.00 Td (2/5) Tj ET
+endstream
+endobj
+
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Contents 10 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+
+10 0 obj
+<< /Length 2934 >>
+stream
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 221.45 786.89 Td (Tiempo de ejecución: ~4 segundos) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 768.89 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 18 Tf 36.00 728.89 Td (5. TESTS DE VALIDACIÓN \(ZOD\)) Tj ET
+0.145 0.388 0.922 rg
+BT /F2 14 Tf 36.00 689.49 Td (Validaciones Implementadas) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 667.29 Td (• dependency_id: Debe ser un número entero positivo) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 649.29 Td (• scheduled_date: No puede ser fin de semana ni fecha pasada) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 631.29 Td (• scheduled_time: Debe estar entre 8:00 AM y 5:00 PM) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 613.29 Td (• reason: Mínimo 10 caracteres, máximo 500) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 595.29 Td (• notes: Opcional, máximo 1000 caracteres) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 577.29 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 14 Tf 36.00 545.29 Td (Ejemplo de Test) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 523.09 Td (it\("debería rechazar fines de semana", \(\) => {) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 505.09 Td (  const result = appointmentSchema.safeParse\({) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 487.09 Td (    dependency_id: 1,) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 469.09 Td (    scheduled_date: "2026-07-12", // Domingo) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 451.09 Td (    scheduled_time: "10:00",) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 433.09 Td (    reason: "Orientación vocacional",) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 415.09 Td (  }\);) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 397.09 Td (  expect\(result.success\).toBe\(false\);) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 379.09 Td (}\);) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 361.09 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 18 Tf 36.00 321.09 Td (6. TESTS DE HOOKS) Tj ET
+0.145 0.388 0.922 rg
+BT /F2 14 Tf 36.00 281.69 Td (useAppointments.test.js) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 259.49 Td (Funcionalidades Probadas:) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 241.49 Td (• Inicialización con estado idle) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 223.49 Td (• Funciones necesarias disponibles) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 205.49 Td (• Filtros de búsqueda inicializados) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 187.49 Td (• Actualización de filtros) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 169.49 Td (• Limpieza de filtros) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 151.49 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 18 Tf 36.00 111.49 Td (7. TESTS DE COMPONENTES) Tj ET
+0.145 0.388 0.922 rg
+BT /F2 14 Tf 36.00 72.09 Td (ErrorBoundary.test.jsx) Tj ET
+0.612 0.639 0.682 rg
+BT /F1 7 Tf 36.00 30.00 Td (Testing Unitario - Sistema de Gestión de Citas SENA | Confidencial) Tj ET
+BT /F1 7 Tf 549.55 30.00 Td (3/5) Tj ET
+endstream
+endobj
+
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Contents 12 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+
+12 0 obj
+<< /Length 4967 >>
+stream
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 786.89 Td (Funcionalidades Probadas:) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 768.89 Td (• Renderizado de children cuando no hay error) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 750.89 Td (• Renderizado de fallback cuando hay error) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 732.89 Td (• Botón de reintentar disponible) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 714.89 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 18 Tf 36.00 674.89 Td (8. COMANDOS DE EJECUCIÓN) Tj ET
+0.976 0.980 0.988 rg
+36.00 644.49 523.28 15.00 re f
+0.75 w 0.820 0.835 0.859 RG
+36.00 644.49 m 559.28 644.49 l S
+0.216 0.255 0.318 rg
+q 36.00 644.49 62.79 15.00 re W n
+BT /F2 8 Tf 39.00 648.49 Td (Comando) Tj ET
+Q
+q 98.79 644.49 167.45 15.00 re W n
+BT /F2 8 Tf 101.79 648.49 Td (Descripción) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 632.49 m 559.28 632.49 l S
+0.216 0.255 0.318 rg
+q 36.00 632.49 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 635.49 Td (npm run test) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 632.49 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 635.49 Td (Ejecutar todos los tests unitarios) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 607.99 m 559.28 607.99 l S
+0.216 0.255 0.318 rg
+q 36.00 607.99 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 623.49 Td (npm run) Tj ET
+Q
+q 36.00 607.99 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 613.74 Td (test:watch) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 607.99 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 610.99 Td (Modo watch para desarrollo) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 583.49 m 559.28 583.49 l S
+0.216 0.255 0.318 rg
+q 36.00 583.49 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 598.99 Td (npm run) Tj ET
+Q
+q 36.00 583.49 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 589.24 Td (test:coverage) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 583.49 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 586.49 Td (Con cobertura de código) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 571.49 m 559.28 571.49 l S
+0.216 0.255 0.318 rg
+q 36.00 571.49 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 574.49 Td (npm run test:e2e) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 571.49 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 574.49 Td (Tests E2E con Playwright) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 559.49 m 559.28 559.49 l S
+0.216 0.255 0.318 rg
+q 36.00 559.49 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 562.49 Td (npm run test:all) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 559.49 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 562.49 Td (Unit + E2E tests) Tj ET
+Q
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 543.49 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 18 Tf 36.00 503.49 Td (9. MEJORES PRÁCTICAS) Tj ET
+0.145 0.388 0.922 rg
+BT /F2 14 Tf 36.00 464.09 Td (Naming Convenciones) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 441.89 Td (? Bueno: Describir comportamiento) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 423.89 Td (• "debería crear una cita cuando los datos son válidos") Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 405.89 Td () Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 387.89 Td (? Malo: Describir implementación) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 369.89 Td (• "createAppointment funciona") Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 351.89 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 14 Tf 36.00 319.89 Td (Patrón Arrange-Act-Assert) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 297.69 Td (it\("debería calcular el total", \(\) => {) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 279.69 Td (  // Arrange) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 261.69 Td (  const items = [{ price: 10 }, { price: 20 }];) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 243.69 Td (  // Act) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 225.69 Td (  const total = calculateTotal\(items\);) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 207.69 Td (  // Assert) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 189.69 Td (  expect\(total\).toBe\(30\);) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 171.69 Td (}\);) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 153.69 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 18 Tf 36.00 113.69 Td (10. RESUMEN DE COBERTURA) Tj ET
+0.976 0.980 0.988 rg
+36.00 83.29 523.28 15.00 re f
+0.75 w 0.820 0.835 0.859 RG
+36.00 83.29 m 559.28 83.29 l S
+0.216 0.255 0.318 rg
+q 36.00 83.29 62.79 15.00 re W n
+BT /F2 8 Tf 39.00 87.29 Td (Categoría) Tj ET
+Q
+q 98.79 83.29 167.45 15.00 re W n
+BT /F2 8 Tf 101.79 87.29 Td (Cantidad) Tj ET
+Q
+q 266.24 83.29 94.19 15.00 re W n
+BT /F2 8 Tf 269.24 87.29 Td (Estado) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 71.29 m 559.28 71.29 l S
+0.216 0.255 0.318 rg
+q 36.00 71.29 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 74.29 Td (Unit Tests) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 71.29 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 74.29 Td (32) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 71.29 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 74.29 Td (? Implementados) Tj ET
+Q
+0.612 0.639 0.682 rg
+BT /F1 7 Tf 36.00 30.00 Td (Testing Unitario - Sistema de Gestión de Citas SENA | Confidencial) Tj ET
+BT /F1 7 Tf 549.55 30.00 Td (4/5) Tj ET
+endstream
+endobj
+
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Contents 14 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+
+14 0 obj
+<< /Length 2527 >>
+stream
+0.976 0.980 0.988 rg
+36.00 781.89 523.28 15.00 re f
+0.75 w 0.820 0.835 0.859 RG
+36.00 781.89 m 559.28 781.89 l S
+0.216 0.255 0.318 rg
+q 36.00 781.89 62.79 15.00 re W n
+BT /F2 8 Tf 39.00 785.89 Td (Categoría) Tj ET
+Q
+q 98.79 781.89 167.45 15.00 re W n
+BT /F2 8 Tf 101.79 785.89 Td (Cantidad) Tj ET
+Q
+q 266.24 781.89 94.19 15.00 re W n
+BT /F2 8 Tf 269.24 785.89 Td (Estado) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 757.39 m 559.28 757.39 l S
+0.216 0.255 0.318 rg
+q 36.00 757.39 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 772.89 Td (Tests de) Tj ET
+Q
+q 36.00 757.39 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 763.14 Td (Validación) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 757.39 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 760.39 Td (24) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 757.39 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 760.39 Td (? Passing) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 745.39 m 559.28 745.39 l S
+0.216 0.255 0.318 rg
+q 36.00 745.39 62.79 12.00 re W n
+BT /F1 7.5 Tf 39.00 748.39 Td (Tests de Hooks) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 745.39 167.45 12.00 re W n
+BT /F1 7.5 Tf 101.79 748.39 Td (5) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 745.39 94.19 12.00 re W n
+BT /F1 7.5 Tf 269.24 748.39 Td (? Passing) Tj ET
+Q
+0.25 w 0.898 0.906 0.922 RG
+36.00 720.89 m 559.28 720.89 l S
+0.216 0.255 0.318 rg
+q 36.00 720.89 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 736.39 Td (Tests de) Tj ET
+Q
+q 36.00 720.89 62.79 24.50 re W n
+BT /F1 7.5 Tf 39.00 726.64 Td (Componentes) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 98.79 720.89 167.45 24.50 re W n
+BT /F1 7.5 Tf 101.79 723.89 Td (3) Tj ET
+Q
+0.216 0.255 0.318 rg
+q 266.24 720.89 94.19 24.50 re W n
+BT /F1 7.5 Tf 269.24 723.89 Td (? Passing) Tj ET
+Q
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 704.89 Td () Tj ET
+0.145 0.388 0.922 rg
+BT /F2 14 Tf 36.00 672.89 Td (Conclusión) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 650.69 Td (El sistema de testing está completamente configurado y funcionando. Los 32 tests implementados garantizan la) Tj ET
+BT /F1 10 Tf 36.00 636.69 Td (calidad de las funcionalidades críticas del sistema, incluyendo validación de datos, lógica de hooks y manejo) Tj ET
+BT /F1 10 Tf 36.00 622.69 Td (de errores de componentes.) Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 36.00 604.69 Td () Tj ET
+0.216 0.255 0.318 rg
+BT /F1 10 Tf 128.20 586.69 Td (Documento generado automáticamente - Sistema de Gestión de Citas SENA) Tj ET
+0.612 0.639 0.682 rg
+BT /F1 7 Tf 36.00 30.00 Td (Testing Unitario - Sistema de Gestión de Citas SENA | Confidencial) Tj ET
+BT /F1 7 Tf 549.55 30.00 Td (5/5) Tj ET
+endstream
+endobj
+
+15 0 obj
+<< /Title <FEFF0044006F00630075006D0065006E007400610063006900F3006E002000640065002000540065007300740069006E00670020002D002000530069007300740065006D006100200064006500200047006500730074006900F3006E002000640065002000430069007400610073002000530045004E0041> /Producer (pdfnative) /CreationDate (D:20260709084245-05'00') >>
+endobj
+
+16 0 obj
+<< /Length 2988 >>
+stream
+/CIDInit /ProcSet findresource begin
+12 dict begin
+begincmap
+/CIDSystemInfo << /Registry (Adobe) /Ordering (UCS) /Supplement 0 >> def
+/CMapName /Adobe-Identity-UCS def
+/CMapType 2 def
+1 begincodespacerange
+<20> <FF>
+endcodespacerange
+100 beginbfchar
+<20> <0020>
+<21> <0021>
+<22> <0022>
+<23> <0023>
+<24> <0024>
+<25> <0025>
+<26> <0026>
+<27> <0027>
+<28> <0028>
+<29> <0029>
+<2A> <002A>
+<2B> <002B>
+<2C> <002C>
+<2D> <002D>
+<2E> <002E>
+<2F> <002F>
+<30> <0030>
+<31> <0031>
+<32> <0032>
+<33> <0033>
+<34> <0034>
+<35> <0035>
+<36> <0036>
+<37> <0037>
+<38> <0038>
+<39> <0039>
+<3A> <003A>
+<3B> <003B>
+<3C> <003C>
+<3D> <003D>
+<3E> <003E>
+<3F> <003F>
+<40> <0040>
+<41> <0041>
+<42> <0042>
+<43> <0043>
+<44> <0044>
+<45> <0045>
+<46> <0046>
+<47> <0047>
+<48> <0048>
+<49> <0049>
+<4A> <004A>
+<4B> <004B>
+<4C> <004C>
+<4D> <004D>
+<4E> <004E>
+<4F> <004F>
+<50> <0050>
+<51> <0051>
+<52> <0052>
+<53> <0053>
+<54> <0054>
+<55> <0055>
+<56> <0056>
+<57> <0057>
+<58> <0058>
+<59> <0059>
+<5A> <005A>
+<5B> <005B>
+<5C> <005C>
+<5D> <005D>
+<5E> <005E>
+<5F> <005F>
+<60> <0060>
+<61> <0061>
+<62> <0062>
+<63> <0063>
+<64> <0064>
+<65> <0065>
+<66> <0066>
+<67> <0067>
+<68> <0068>
+<69> <0069>
+<6A> <006A>
+<6B> <006B>
+<6C> <006C>
+<6D> <006D>
+<6E> <006E>
+<6F> <006F>
+<70> <0070>
+<71> <0071>
+<72> <0072>
+<73> <0073>
+<74> <0074>
+<75> <0075>
+<76> <0076>
+<77> <0077>
+<78> <0078>
+<79> <0079>
+<7A> <007A>
+<7B> <007B>
+<7C> <007C>
+<7D> <007D>
+<7E> <007E>
+<80> <20AC>
+<82> <201A>
+<83> <0192>
+<84> <201E>
+<85> <2026>
+endbfchar
+100 beginbfchar
+<86> <2020>
+<87> <2021>
+<88> <02C6>
+<89> <2030>
+<8A> <0160>
+<8B> <2039>
+<8C> <0152>
+<8E> <017D>
+<91> <2018>
+<92> <2019>
+<93> <201C>
+<94> <201D>
+<95> <2022>
+<96> <2013>
+<97> <2014>
+<98> <02DC>
+<99> <2122>
+<9A> <0161>
+<9B> <203A>
+<9C> <0153>
+<9E> <017E>
+<9F> <0178>
+<A0> <00A0>
+<A1> <00A1>
+<A2> <00A2>
+<A3> <00A3>
+<A4> <00A4>
+<A5> <00A5>
+<A6> <00A6>
+<A7> <00A7>
+<A8> <00A8>
+<A9> <00A9>
+<AA> <00AA>
+<AB> <00AB>
+<AC> <00AC>
+<AD> <00AD>
+<AE> <00AE>
+<AF> <00AF>
+<B0> <00B0>
+<B1> <00B1>
+<B2> <00B2>
+<B3> <00B3>
+<B4> <00B4>
+<B5> <00B5>
+<B6> <00B6>
+<B7> <00B7>
+<B8> <00B8>
+<B9> <00B9>
+<BA> <00BA>
+<BB> <00BB>
+<BC> <00BC>
+<BD> <00BD>
+<BE> <00BE>
+<BF> <00BF>
+<C0> <00C0>
+<C1> <00C1>
+<C2> <00C2>
+<C3> <00C3>
+<C4> <00C4>
+<C5> <00C5>
+<C6> <00C6>
+<C7> <00C7>
+<C8> <00C8>
+<C9> <00C9>
+<CA> <00CA>
+<CB> <00CB>
+<CC> <00CC>
+<CD> <00CD>
+<CE> <00CE>
+<CF> <00CF>
+<D0> <00D0>
+<D1> <00D1>
+<D2> <00D2>
+<D3> <00D3>
+<D4> <00D4>
+<D5> <00D5>
+<D6> <00D6>
+<D7> <00D7>
+<D8> <00D8>
+<D9> <00D9>
+<DA> <00DA>
+<DB> <00DB>
+<DC> <00DC>
+<DD> <00DD>
+<DE> <00DE>
+<DF> <00DF>
+<E0> <00E0>
+<E1> <00E1>
+<E2> <00E2>
+<E3> <00E3>
+<E4> <00E4>
+<E5> <00E5>
+<E6> <00E6>
+<E7> <00E7>
+<E8> <00E8>
+<E9> <00E9>
+<EA> <00EA>
+<EB> <00EB>
+<EC> <00EC>
+<ED> <00ED>
+endbfchar
+18 beginbfchar
+<EE> <00EE>
+<EF> <00EF>
+<F0> <00F0>
+<F1> <00F1>
+<F2> <00F2>
+<F3> <00F3>
+<F4> <00F4>
+<F5> <00F5>
+<F6> <00F6>
+<F7> <00F7>
+<F8> <00F8>
+<F9> <00F9>
+<FA> <00FA>
+<FB> <00FB>
+<FC> <00FC>
+<FD> <00FD>
+<FE> <00FE>
+<FF> <00FF>
+endbfchar
+endcmap
+CMapName currentdict /CMap defineresource pop
+end
+end
+endstream
+endobj
+
+xref
+0 17
+0000000000 65535 f 
+0000000016 00000 n 
+0000000066 00000 n 
+0000000150 00000 n 
+0000000266 00000 n 
+0000000387 00000 n 
+0000000530 00000 n 
+0000005101 00000 n 
+0000005244 00000 n 
+0000012327 00000 n 
+0000012471 00000 n 
+0000015459 00000 n 
+0000015604 00000 n 
+0000020625 00000 n 
+0000020770 00000 n 
+0000023351 00000 n 
+0000023686 00000 n 
+trailer
+<< /Size 17 /Root 1 0 R /Info 15 0 R /ID [<1B14227E6A17AB919FB833F153C17B83> <1B14227E6A17AB919FB833F153C17B83>] >>
+startxref
+26728
+%%EOF
